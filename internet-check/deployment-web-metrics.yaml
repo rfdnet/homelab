@@ -21,6 +21,13 @@ spec:
         ports:
         - containerPort: 80
           name: metrics
+        resources:
+          requests:
+            cpu: 100m
+            memory: 64Mi
+          limits:
+            cpu: 300m
+            memory: 256Mi
         volumeMounts:
         - name: shared-metrics
           mountPath: /usr/share/nginx/html

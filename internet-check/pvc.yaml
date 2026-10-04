@@ -9,4 +9,4 @@ spec:
     - ReadWriteMany # Permite leitura e escrita compartilhada entre nós
   resources:
     requests:
-      storage: 1Gi
+      storage: 2Gi

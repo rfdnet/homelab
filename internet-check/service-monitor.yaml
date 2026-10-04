@@ -2,20 +2,21 @@ apiVersion: monitoring.coreos.com/v1
 kind: ServiceMonitor
 metadata:
   name: speedtest-exporter
-  namespace: monitoring  # <-- Criado no namespace do Prometheus
+  namespace: monitoring  # Onde o Prometheus Operator lê as regras
   labels:
     app.kubernetes.io/component: exporter
     app.kubernetes.io/name: speedtest-exporter
-    app.kubernetes.io/part-of: kube-prometheus
+    release: k8s         # Garante que o Prometheus Operator do kube-prometheus encontre este monitor
 spec:
   jobLabel: speedtest-exporter
   namespaceSelector:
     matchNames:
-      - internet-check-home  # <-- Onde o seu exporter realmente está rodando
+      - internet-check-home  # Onde o pod do speedtest-exporter está rodando
   selector:
     matchLabels:
-      app: speedtest-exporter
+      app: speedtest-exporter-http  # Deve bater com as labels do Service do speedtest
   endpoints:
-    - port: metrics
+    - port: metrics          # Nome da porta configurada no Service do exporter
+      path: /speedtest.prom  # Caminho exato onde as métricas são expostas
       interval: 60s
       scrapeTimeout: 30s
