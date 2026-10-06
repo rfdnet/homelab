@@ -14,3 +14,20 @@ spec:
       protocol: TCP
   selector:
     app: speedtest-exporter-http
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: speedtest-tracker-service
+  namespace: internet-check-home
+  labels:
+    app.kubernetes.io/name: speedtest-tracker
+spec:
+  type: LoadBalancer
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+      protocol: TCP
+  selector:
+    app.kubernetes.io/name: speedtest-tracker
