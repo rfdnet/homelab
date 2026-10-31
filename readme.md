@@ -33,3 +33,25 @@ Monitoramento automatizado de velocidade de internet (Download, Upload e Latênc
 * **Verificar o PodMonitor**:
   ```bash
   kubectl get podmonitor -A
+
+
+
+
+# K8s Medidor Link & Observabilidade
+
+Este repositório contém a infraestrutura e os manifestos Kubernetes essenciais para o funcionamento do ambiente de monitoramento (Prometheus e Grafana), balanceamento de rede (MetalLB e Ingress NGINX) e da aplicação de teste de velocidade de internet (`internet-check`).
+
+## 📂 Estrutura de Manifestos Essenciais
+
+| Arquivo / Manifesto | Caminho (Path) | Descrição |
+| :--- | :--- | :--- |
+| **Ingress LB** | `ingress-nginx-lb.yaml` | Configuração de balanceamento e roteamento de tráfego de entrada. |
+| **NFS Provisioner** | `internet-check/nfs-provisioner.yaml` | Provedor de armazenamento em rede para persistência de dados. |
+| **Speedtest Script** | `internet-check/speedtest-script-cm.yaml` | ConfigMap com o script de coleta de métricas de internet. |
+| **Grafana Deployment** | `kube-prometheus/manifests/grafana-deployment.yaml` | Deployment oficial do Grafana integrado ao volume NFS. |
+| **Grafana PVC** | `kube-prometheus/manifests/grafana-pvc.yaml` | Solicitação de volume persistente para o painel de visualização. |
+| **Grafana Ingress** | `kube-prometheus/manifests/grafana-ingress.yaml` | Rota de acesso via domínio local (`http://grafana.home`). |
+| **Grafana Admin Secret** | `kube-prometheus/manifests/grafana-admin-secret.yaml` | Credenciais de acesso protegidas por Secret. |
+| **Prometheus Instance** | `kube-prometheus/manifests/prometheus-prometheus.yaml` | Configuração do coletor de métricas do cluster. |
+| **MetalLB Native** | `metallb/metallb-native.yaml` | Implementação do MetalLB para serviços LoadBalancer. |
+| **MetalLB Config** | `metallb/metallb-config.yaml` | Pool de IPs atribuídos à rede local pelo MetalLB. |

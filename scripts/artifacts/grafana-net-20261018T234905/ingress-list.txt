@@ -1,0 +1,2 @@
+NAME              CLASS   HOSTS          ADDRESS         PORTS   AGE
+grafana-ingress   nginx   grafana.home   192.168.0.122   80      14d

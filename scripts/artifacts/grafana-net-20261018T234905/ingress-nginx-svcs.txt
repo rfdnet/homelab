@@ -1,0 +1,2 @@
+NAME                       TYPE           CLUSTER-IP      EXTERNAL-IP     PORT(S)                      AGE   SELECTOR
+ingress-nginx-controller   LoadBalancer   10.98.118.162   192.168.0.182   80:32673/TCP,443:32540/TCP   63m   app.kubernetes.io/component=controller,app.kubernetes.io/name=ingress-nginx

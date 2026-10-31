@@ -1,0 +1,27 @@
+apiVersion: v1
+kind: Endpoints
+metadata:
+  annotations:
+    endpoints.kubernetes.io/last-change-trigger-time: "2026-10-19T01:45:44Z"
+  creationTimestamp: "2026-10-19T01:45:44Z"
+  labels:
+    app.kubernetes.io/component: grafana
+    app.kubernetes.io/name: grafana
+    app.kubernetes.io/part-of: kube-prometheus
+  name: grafana
+  namespace: monitoring
+  resourceVersion: "28867680"
+  uid: 5e05bf70-3b09-40ff-b7db-945d3697e087
+subsets:
+- addresses:
+  - ip: 10.44.0.10
+    nodeName: mosca-2
+    targetRef:
+      kind: Pod
+      name: grafana-7b58b5c7dc-fk8hk
+      namespace: monitoring
+      uid: 3be73288-270f-49a1-a939-07a434e59446
+  ports:
+  - name: http
+    port: 3000
+    protocol: TCP

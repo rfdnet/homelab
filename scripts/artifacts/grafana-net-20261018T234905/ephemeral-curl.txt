@@ -1,0 +1,4 @@
+If you don't see a command prompt, try pressing enter.
+curl: (28) Connection timed out after 5000 milliseconds
+CONNECT_FAIL:28
+pod "curl-test" deleted

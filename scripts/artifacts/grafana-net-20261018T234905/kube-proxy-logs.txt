@@ -1,0 +1,561 @@
+I1003 23:22:20.613645       1 trace.go:236] Trace[1969369509]: "iptables ChainExists" (03-Oct-2026 23:22:16.302) (total time: 4070ms):
+Trace[1969369509]: [4.070908087s] [4.070908087s] END
+I1003 23:22:51.250187       1 trace.go:236] Trace[971388962]: "iptables ChainExists" (03-Oct-2026 23:22:47.095) (total time: 4155ms):
+Trace[971388962]: [4.155074065s] [4.155074065s] END
+I1003 23:22:51.250844       1 trace.go:236] Trace[1842080482]: "iptables ChainExists" (03-Oct-2026 23:22:47.094) (total time: 3960ms):
+Trace[1842080482]: [3.960278636s] [3.960278636s] END
+I1003 23:23:25.267317       1 trace.go:236] Trace[788851127]: "iptables ChainExists" (03-Oct-2026 23:23:16.310) (total time: 8440ms):
+Trace[788851127]: [8.440411898s] [8.440411898s] END
+I1003 23:23:25.267406       1 trace.go:236] Trace[692308511]: "iptables ChainExists" (03-Oct-2026 23:23:16.330) (total time: 8420ms):
+Trace[692308511]: [8.42020242s] [8.42020242s] END
+I1003 23:23:49.095158       1 trace.go:236] Trace[472566713]: "iptables ChainExists" (03-Oct-2026 23:23:45.762) (total time: 2865ms):
+Trace[472566713]: [2.865206642s] [2.865206642s] END
+I1003 23:23:49.095469       1 trace.go:236] Trace[2010757569]: "iptables ChainExists" (03-Oct-2026 23:23:45.795) (total time: 2821ms):
+Trace[2010757569]: [2.821618738s] [2.821618738s] END
+I1003 23:24:21.422712       1 trace.go:236] Trace[1591462954]: "iptables ChainExists" (03-Oct-2026 23:24:16.958) (total time: 4198ms):
+Trace[1591462954]: [4.198818777s] [4.198818777s] END
+I1003 23:24:21.425643       1 trace.go:236] Trace[2009211773]: "iptables ChainExists" (03-Oct-2026 23:24:16.895) (total time: 4486ms):
+Trace[2009211773]: [4.486057788s] [4.486057788s] END
+I1003 23:24:52.240083       1 trace.go:236] Trace[687256606]: "iptables ChainExists" (03-Oct-2026 23:24:46.598) (total time: 5408ms):
+Trace[687256606]: [5.408248194s] [5.408248194s] END
+I1003 23:24:52.244738       1 trace.go:236] Trace[1655384676]: "iptables ChainExists" (03-Oct-2026 23:24:46.598) (total time: 5408ms):
+Trace[1655384676]: [5.408408886s] [5.408408886s] END
+I1003 23:25:19.977692       1 trace.go:236] Trace[275937962]: "iptables ChainExists" (03-Oct-2026 23:25:16.287) (total time: 3532ms):
+Trace[275937962]: [3.532810682s] [3.532810682s] END
+I1003 23:25:19.980297       1 trace.go:236] Trace[1190886768]: "iptables ChainExists" (03-Oct-2026 23:25:16.287) (total time: 3532ms):
+Trace[1190886768]: [3.532915708s] [3.532915708s] END
+I1003 23:25:49.481500       1 trace.go:236] Trace[587415579]: "iptables ChainExists" (03-Oct-2026 23:25:46.499) (total time: 2977ms):
+Trace[587415579]: [2.977217232s] [2.977217232s] END
+I1003 23:25:49.481550       1 trace.go:236] Trace[158175206]: "iptables ChainExists" (03-Oct-2026 23:25:46.499) (total time: 2977ms):
+Trace[158175206]: [2.97726415s] [2.97726415s] END
+I1003 23:26:18.583071       1 trace.go:236] Trace[1101211830]: "iptables ChainExists" (03-Oct-2026 23:26:16.468) (total time: 2086ms):
+Trace[1101211830]: [2.086054743s] [2.086054743s] END
+I1003 23:26:18.711107       1 trace.go:236] Trace[1131838680]: "iptables ChainExists" (03-Oct-2026 23:26:16.461) (total time: 2092ms):
+Trace[1131838680]: [2.092801021s] [2.092801021s] END
+I1003 23:26:52.577643       1 trace.go:236] Trace[2101034061]: "iptables ChainExists" (03-Oct-2026 23:26:46.766) (total time: 5534ms):
+Trace[2101034061]: [5.534458507s] [5.534458507s] END
+I1003 23:26:52.578857       1 trace.go:236] Trace[367735152]: "iptables ChainExists" (03-Oct-2026 23:26:47.024) (total time: 5284ms):
+Trace[367735152]: [5.284168627s] [5.284168627s] END
+I1003 23:28:34.422689       1 trace.go:236] Trace[1139505734]: "iptables save" (03-Oct-2026 23:28:31.528) (total time: 2797ms):
+Trace[1139505734]: [2.797606289s] [2.797606289s] END
+I1003 23:28:38.052741       1 trace.go:236] Trace[1717615117]: "iptables restore" (03-Oct-2026 23:28:34.423) (total time: 2939ms):
+Trace[1717615117]: [2.939919885s] [2.939919885s] END
+I1003 23:28:49.217714       1 trace.go:236] Trace[927473640]: "iptables ChainExists" (03-Oct-2026 23:28:46.958) (total time: 2259ms):
+Trace[927473640]: [2.259477892s] [2.259477892s] END
+I1003 23:28:49.218878       1 trace.go:236] Trace[56535316]: "iptables ChainExists" (03-Oct-2026 23:28:47.103) (total time: 2115ms):
+Trace[56535316]: [2.115775595s] [2.115775595s] END
+I1003 23:31:22.826134       1 trace.go:236] Trace[2103949898]: "iptables ChainExists" (03-Oct-2026 23:31:17.192) (total time: 5329ms):
+Trace[2103949898]: [5.329677991s] [5.329677991s] END
+I1003 23:31:22.835578       1 trace.go:236] Trace[1804225673]: "iptables ChainExists" (03-Oct-2026 23:31:17.187) (total time: 5334ms):
+Trace[1804225673]: [5.334355236s] [5.334355236s] END
+I1003 23:32:18.887746       1 trace.go:236] Trace[1674298128]: "iptables ChainExists" (03-Oct-2026 23:32:16.002) (total time: 2665ms):
+Trace[1674298128]: [2.66525559s] [2.66525559s] END
+I1003 23:32:18.888041       1 trace.go:236] Trace[948812615]: "iptables ChainExists" (03-Oct-2026 23:32:16.012) (total time: 2655ms):
+Trace[948812615]: [2.655844009s] [2.655844009s] END
+I1003 23:32:51.267441       1 trace.go:236] Trace[1828644348]: "iptables ChainExists" (03-Oct-2026 23:32:47.190) (total time: 3822ms):
+Trace[1828644348]: [3.822373279s] [3.822373279s] END
+I1003 23:32:51.267583       1 trace.go:236] Trace[1310268954]: "iptables ChainExists" (03-Oct-2026 23:32:47.301) (total time: 3711ms):
+Trace[1310268954]: [3.711071819s] [3.711071819s] END
+I1003 23:33:22.236313       1 trace.go:236] Trace[742949827]: "iptables ChainExists" (03-Oct-2026 23:33:17.436) (total time: 4412ms):
+Trace[742949827]: [4.412884921s] [4.412884921s] END
+I1003 23:33:22.235910       1 trace.go:236] Trace[1916498689]: "iptables ChainExists" (03-Oct-2026 23:33:17.437) (total time: 4411ms):
+Trace[1916498689]: [4.411009072s] [4.411009072s] END
+I1003 23:33:51.110972       1 trace.go:236] Trace[1266873904]: "iptables ChainExists" (03-Oct-2026 23:33:47.146) (total time: 3903ms):
+Trace[1266873904]: [3.903075492s] [3.903075492s] END
+I1003 23:33:51.112464       1 trace.go:236] Trace[1481170176]: "iptables ChainExists" (03-Oct-2026 23:33:47.145) (total time: 3943ms):
+Trace[1481170176]: [3.943291372s] [3.943291372s] END
+I1003 23:34:19.844680       1 trace.go:236] Trace[550808353]: "iptables ChainExists" (03-Oct-2026 23:34:16.604) (total time: 3021ms):
+Trace[550808353]: [3.021516592s] [3.021516592s] END
+I1003 23:34:19.844764       1 trace.go:236] Trace[924196293]: "iptables ChainExists" (03-Oct-2026 23:34:16.511) (total time: 3087ms):
+Trace[924196293]: [3.087203418s] [3.087203418s] END
+I1003 23:35:19.172820       1 trace.go:236] Trace[714272462]: "iptables save" (03-Oct-2026 23:35:15.112) (total time: 2816ms):
+Trace[714272462]: [2.816292779s] [2.816292779s] END
+I1003 23:35:30.293009       1 trace.go:236] Trace[679659163]: "iptables save" (03-Oct-2026 23:35:24.705) (total time: 5378ms):
+Trace[679659163]: [5.378487723s] [5.378487723s] END
+I1003 23:35:34.226655       1 trace.go:236] Trace[1689684131]: "iptables restore" (03-Oct-2026 23:35:31.285) (total time: 2697ms):
+Trace[1689684131]: [2.69773396s] [2.69773396s] END
+I1003 23:35:49.772099       1 trace.go:236] Trace[543507888]: "iptables ChainExists" (03-Oct-2026 23:35:46.009) (total time: 3145ms):
+Trace[543507888]: [3.145840162s] [3.145840162s] END
+I1003 23:35:49.772363       1 trace.go:236] Trace[482073150]: "iptables ChainExists" (03-Oct-2026 23:35:45.955) (total time: 3202ms):
+Trace[482073150]: [3.202904293s] [3.202904293s] END
+I1003 23:36:19.697717       1 trace.go:236] Trace[411462305]: "iptables ChainExists" (03-Oct-2026 23:36:15.980) (total time: 3488ms):
+Trace[411462305]: [3.488612673s] [3.488612673s] END
+I1003 23:36:19.697869       1 trace.go:236] Trace[2066165889]: "iptables ChainExists" (03-Oct-2026 23:36:15.982) (total time: 3487ms):
+Trace[2066165889]: [3.487353547s] [3.487353547s] END
+I1003 23:40:50.847629       1 trace.go:236] Trace[506736362]: "iptables ChainExists" (03-Oct-2026 23:40:46.960) (total time: 3476ms):
+Trace[506736362]: [3.476265661s] [3.476265661s] END
+I1003 23:40:50.848560       1 trace.go:236] Trace[1658539958]: "iptables ChainExists" (03-Oct-2026 23:40:46.960) (total time: 3478ms):
+Trace[1658539958]: [3.478039933s] [3.478039933s] END
+I1003 23:41:26.558726       1 trace.go:236] Trace[1778792768]: "iptables ChainExists" (03-Oct-2026 23:41:17.646) (total time: 8435ms):
+Trace[1778792768]: [8.435410163s] [8.435410163s] END
+I1003 23:41:26.558559       1 trace.go:236] Trace[577575379]: "iptables ChainExists" (03-Oct-2026 23:41:17.646) (total time: 8437ms):
+Trace[577575379]: [8.437758336s] [8.437758336s] END
+I1003 23:41:50.373441       1 trace.go:236] Trace[1060910934]: "iptables ChainExists" (03-Oct-2026 23:41:46.077) (total time: 4243ms):
+Trace[1060910934]: [4.24386538s] [4.24386538s] END
+I1003 23:41:50.373441       1 trace.go:236] Trace[1917268226]: "iptables ChainExists" (03-Oct-2026 23:41:46.077) (total time: 4242ms):
+Trace[1917268226]: [4.242942165s] [4.242942165s] END
+I1003 23:42:21.714534       1 trace.go:236] Trace[698754554]: "iptables ChainExists" (03-Oct-2026 23:42:17.191) (total time: 4464ms):
+Trace[698754554]: [4.464329406s] [4.464329406s] END
+I1003 23:42:21.714953       1 trace.go:236] Trace[263968321]: "iptables ChainExists" (03-Oct-2026 23:42:17.197) (total time: 4458ms):
+Trace[263968321]: [4.458569662s] [4.458569662s] END
+I1003 23:42:49.249763       1 trace.go:236] Trace[1307194251]: "iptables ChainExists" (03-Oct-2026 23:42:46.381) (total time: 2758ms):
+Trace[1307194251]: [2.758012245s] [2.758012245s] END
+I1003 23:42:49.250010       1 trace.go:236] Trace[1211936530]: "iptables ChainExists" (03-Oct-2026 23:42:46.453) (total time: 2632ms):
+Trace[1211936530]: [2.632270747s] [2.632270747s] END
+I1003 23:43:19.494901       1 trace.go:236] Trace[586206954]: "iptables ChainExists" (03-Oct-2026 23:43:16.815) (total time: 2222ms):
+Trace[586206954]: [2.222780389s] [2.222780389s] END
+I1003 23:43:19.495036       1 trace.go:236] Trace[1333680671]: "iptables ChainExists" (03-Oct-2026 23:43:16.895) (total time: 2142ms):
+Trace[1333680671]: [2.142755812s] [2.142755812s] END
+I1003 23:43:48.160492       1 trace.go:236] Trace[1323563275]: "iptables ChainExists" (03-Oct-2026 23:43:45.956) (total time: 2038ms):
+Trace[1323563275]: [2.038599061s] [2.038599061s] END
+I1003 23:43:48.160688       1 trace.go:236] Trace[1746649020]: "iptables ChainExists" (03-Oct-2026 23:43:45.956) (total time: 2018ms):
+Trace[1746649020]: [2.018087524s] [2.018087524s] END
+I1003 23:44:23.145750       1 trace.go:236] Trace[385564949]: "iptables ChainExists" (03-Oct-2026 23:44:20.141) (total time: 2824ms):
+Trace[385564949]: [2.824519271s] [2.824519271s] END
+I1003 23:44:23.148188       1 trace.go:236] Trace[1470157579]: "iptables ChainExists" (03-Oct-2026 23:44:19.858) (total time: 3108ms):
+Trace[1470157579]: [3.108790502s] [3.108790502s] END
+I1003 23:44:50.022827       1 trace.go:236] Trace[1480344874]: "iptables ChainExists" (03-Oct-2026 23:44:46.667) (total time: 3325ms):
+Trace[1480344874]: [3.325381933s] [3.325381933s] END
+I1003 23:44:50.037646       1 trace.go:236] Trace[791037277]: "iptables ChainExists" (03-Oct-2026 23:44:46.668) (total time: 3328ms):
+Trace[791037277]: [3.328216395s] [3.328216395s] END
+I1003 23:44:54.381485       1 trace.go:236] Trace[1689232831]: "iptables save" (03-Oct-2026 23:44:51.408) (total time: 2879ms):
+Trace[1689232831]: [2.879938415s] [2.879938415s] END
+I1003 23:45:18.954976       1 trace.go:236] Trace[1461918239]: "iptables ChainExists" (03-Oct-2026 23:45:15.859) (total time: 2191ms):
+Trace[1461918239]: [2.191323775s] [2.191323775s] END
+I1003 23:45:18.955088       1 trace.go:236] Trace[1252568340]: "iptables ChainExists" (03-Oct-2026 23:45:15.904) (total time: 2146ms):
+Trace[1252568340]: [2.146257119s] [2.146257119s] END
+I1003 23:46:48.561706       1 trace.go:236] Trace[553082398]: "iptables ChainExists" (03-Oct-2026 23:46:46.348) (total time: 2116ms):
+Trace[553082398]: [2.116761886s] [2.116761886s] END
+I1003 23:46:48.563090       1 trace.go:236] Trace[1639864661]: "iptables ChainExists" (03-Oct-2026 23:46:46.348) (total time: 2112ms):
+Trace[1639864661]: [2.112218143s] [2.112218143s] END
+I1003 23:47:20.482016       1 trace.go:236] Trace[1597827265]: "iptables ChainExists" (03-Oct-2026 23:47:16.702) (total time: 3589ms):
+Trace[1597827265]: [3.589057918s] [3.589057918s] END
+I1003 23:47:20.482016       1 trace.go:236] Trace[85150372]: "iptables ChainExists" (03-Oct-2026 23:47:16.702) (total time: 3611ms):
+Trace[85150372]: [3.611572622s] [3.611572622s] END
+I1003 23:47:50.463687       1 trace.go:236] Trace[1079706473]: "iptables ChainExists" (03-Oct-2026 23:47:47.377) (total time: 3085ms):
+Trace[1079706473]: [3.085510044s] [3.085510044s] END
+I1003 23:47:50.492010       1 trace.go:236] Trace[20575446]: "iptables ChainExists" (03-Oct-2026 23:47:47.377) (total time: 3085ms):
+Trace[20575446]: [3.085191912s] [3.085191912s] END
+I1003 23:49:10.498953       1 trace.go:236] Trace[1334145651]: "iptables save" (03-Oct-2026 23:49:06.870) (total time: 3536ms):
+Trace[1334145651]: [3.536719812s] [3.536719812s] END
+I1003 23:49:16.228058       1 trace.go:236] Trace[802161738]: "iptables restore" (03-Oct-2026 23:49:10.638) (total time: 5589ms):
+Trace[802161738]: [5.589670652s] [5.589670652s] END
+I1003 23:49:18.670871       1 trace.go:236] Trace[1652635304]: "iptables ChainExists" (03-Oct-2026 23:49:15.764) (total time: 2773ms):
+Trace[1652635304]: [2.77314966s] [2.77314966s] END
+I1003 23:49:18.670046       1 trace.go:236] Trace[320845265]: "iptables ChainExists" (03-Oct-2026 23:49:16.232) (total time: 2309ms):
+Trace[320845265]: [2.309381216s] [2.309381216s] END
+I1004 00:00:53.147969       1 trace.go:236] Trace[916674178]: "iptables ChainExists" (04-Oct-2026 00:00:46.917) (total time: 5521ms):
+Trace[916674178]: [5.521031964s] [5.521031964s] END
+I1004 00:00:53.090084       1 trace.go:236] Trace[2077978480]: "iptables ChainExists" (04-Oct-2026 00:00:46.918) (total time: 5519ms):
+Trace[2077978480]: [5.519107838s] [5.519107838s] END
+I1004 00:01:13.690635       1 trace.go:236] Trace[1737459064]: "iptables save" (04-Oct-2026 00:01:09.175) (total time: 4405ms):
+Trace[1737459064]: [4.405050772s] [4.405050772s] END
+I1004 00:01:16.584037       1 trace.go:236] Trace[1640239232]: "iptables restore" (04-Oct-2026 00:01:13.692) (total time: 2890ms):
+Trace[1640239232]: [2.890796895s] [2.890796895s] END
+I1004 00:13:01.514647       1 trace.go:236] Trace[2066803909]: "DeltaFIFO Pop Process" ID:internet-check-home/speedtest-exporter-http-sngtx,Depth:16,Reason:slow event handlers blocking the queue (04-Oct-2026 00:13:00.550) (total time: 861ms):
+Trace[2066803909]: [861.741313ms] [861.741313ms] END
+I1004 14:58:01.363013       1 trace.go:236] Trace[1404981578]: "DeltaFIFO Pop Process" ID:kube-system/metrics-server-2kj5z,Depth:21,Reason:slow event handlers blocking the queue (04-Oct-2026 14:58:00.711) (total time: 152ms):
+Trace[1404981578]: [152.572247ms] [152.572247ms] END
+I1004 15:00:18.140324       1 trace.go:236] Trace[2138828972]: "iptables ChainExists" (04-Oct-2026 15:00:15.762) (total time: 2330ms):
+Trace[2138828972]: [2.330205196s] [2.330205196s] END
+I1004 15:00:18.140444       1 trace.go:236] Trace[1547424973]: "iptables ChainExists" (04-Oct-2026 15:00:15.762) (total time: 2331ms):
+Trace[1547424973]: [2.331412881s] [2.331412881s] END
+I1006 04:13:00.997644       1 trace.go:236] Trace[855103087]: "DeltaFIFO Pop Process" ID:monitoring/alertmanager-main-p9ff6,Depth:18,Reason:slow event handlers blocking the queue (06-Oct-2026 04:13:00.868) (total time: 112ms):
+Trace[855103087]: [112.440166ms] [112.440166ms] END
+I1010 07:00:19.613193       1 trace.go:236] Trace[1905929929]: "iptables ChainExists" (10-Oct-2026 07:00:15.762) (total time: 3508ms):
+Trace[1905929929]: [3.508612683s] [3.508612683s] END
+I1010 07:00:19.611725       1 trace.go:236] Trace[1652797616]: "iptables ChainExists" (10-Oct-2026 07:00:15.763) (total time: 3507ms):
+Trace[1652797616]: [3.507045111s] [3.507045111s] END
+I1010 07:00:51.105621       1 trace.go:236] Trace[287571326]: "iptables ChainExists" (10-Oct-2026 07:00:45.884) (total time: 4742ms):
+Trace[287571326]: [4.742764501s] [4.742764501s] END
+I1010 07:00:51.109858       1 trace.go:236] Trace[420044234]: "iptables ChainExists" (10-Oct-2026 07:00:45.884) (total time: 4741ms):
+Trace[420044234]: [4.741906537s] [4.741906537s] END
+I1010 07:01:24.515345       1 trace.go:236] Trace[1030179120]: "iptables ChainExists" (10-Oct-2026 07:01:16.822) (total time: 7386ms):
+Trace[1030179120]: [7.386651252s] [7.386651252s] END
+I1010 07:01:24.766009       1 trace.go:236] Trace[1797841858]: "iptables ChainExists" (10-Oct-2026 07:01:16.720) (total time: 7532ms):
+Trace[1797841858]: [7.532734251s] [7.532734251s] END
+I1010 07:02:43.028420       1 trace.go:236] Trace[39076078]: "iptables save" (10-Oct-2026 07:02:38.911) (total time: 3986ms):
+Trace[39076078]: [3.986490132s] [3.986490132s] END
+I1010 07:03:18.273149       1 trace.go:236] Trace[1028948090]: "iptables ChainExists" (10-Oct-2026 07:03:15.904) (total time: 2298ms):
+Trace[1028948090]: [2.298953451s] [2.298953451s] END
+I1010 07:03:18.273720       1 trace.go:236] Trace[1350101265]: "iptables ChainExists" (10-Oct-2026 07:03:15.996) (total time: 2207ms):
+Trace[1350101265]: [2.207198813s] [2.207198813s] END
+I1010 10:01:27.759116       1 trace.go:236] Trace[1939899569]: "iptables ChainExists" (10-Oct-2026 10:01:21.061) (total time: 6061ms):
+Trace[1939899569]: [6.061244904s] [6.061244904s] END
+I1010 10:01:27.760090       1 trace.go:236] Trace[671732908]: "iptables ChainExists" (10-Oct-2026 10:01:19.945) (total time: 7177ms):
+Trace[671732908]: [7.177707766s] [7.177707766s] END
+I1010 19:00:53.652054       1 trace.go:236] Trace[1508075607]: "iptables ChainExists" (10-Oct-2026 19:00:48.715) (total time: 4306ms):
+Trace[1508075607]: [4.306525455s] [4.306525455s] END
+I1010 19:00:53.653353       1 trace.go:236] Trace[1149116606]: "iptables ChainExists" (10-Oct-2026 19:00:48.715) (total time: 4307ms):
+Trace[1149116606]: [4.30795218s] [4.30795218s] END
+I1010 19:01:23.522916       1 trace.go:236] Trace[2119532810]: "iptables ChainExists" (10-Oct-2026 19:01:16.326) (total time: 7136ms):
+Trace[2119532810]: [7.136148854s] [7.136148854s] END
+I1010 19:01:23.522991       1 trace.go:236] Trace[875806790]: "iptables ChainExists" (10-Oct-2026 19:01:16.720) (total time: 6762ms):
+Trace[875806790]: [6.762577958s] [6.762577958s] END
+I1010 19:01:51.226318       1 trace.go:236] Trace[292102643]: "iptables ChainExists" (10-Oct-2026 19:01:46.425) (total time: 4419ms):
+Trace[292102643]: [4.419339924s] [4.419339924s] END
+I1010 19:01:51.226522       1 trace.go:236] Trace[1029637207]: "iptables ChainExists" (10-Oct-2026 19:01:46.425) (total time: 4413ms):
+Trace[1029637207]: [4.413612374s] [4.413612374s] END
+I1010 19:03:19.383905       1 trace.go:236] Trace[1081735242]: "iptables ChainExists" (10-Oct-2026 19:03:16.407) (total time: 2793ms):
+Trace[1081735242]: [2.793816698s] [2.793816698s] END
+I1010 19:03:19.384173       1 trace.go:236] Trace[594513581]: "iptables ChainExists" (10-Oct-2026 19:03:16.408) (total time: 2796ms):
+Trace[594513581]: [2.796825082s] [2.796825082s] END
+I1010 21:26:41.950786       1 trace.go:236] Trace[1992744387]: "iptables save" (10-Oct-2026 21:26:38.665) (total time: 3132ms):
+Trace[1992744387]: [3.132343809s] [3.132343809s] END
+I1010 21:26:59.207502       1 trace.go:236] Trace[1067550596]: "iptables save" (10-Oct-2026 21:26:55.393) (total time: 3719ms):
+Trace[1067550596]: [3.719107342s] [3.719107342s] END
+I1010 21:27:12.419927       1 trace.go:236] Trace[873529760]: "iptables save" (10-Oct-2026 21:27:09.219) (total time: 3009ms):
+Trace[873529760]: [3.00907179s] [3.00907179s] END
+I1010 21:27:14.818452       1 trace.go:236] Trace[1467004229]: "iptables restore" (10-Oct-2026 21:27:12.523) (total time: 2294ms):
+Trace[1467004229]: [2.294686317s] [2.294686317s] END
+I1010 21:28:10.659592       1 trace.go:236] Trace[1961127579]: "iptables save" (10-Oct-2026 21:28:06.673) (total time: 3875ms):
+Trace[1961127579]: [3.875577485s] [3.875577485s] END
+I1010 21:28:14.000749       1 trace.go:236] Trace[1908890056]: "iptables restore" (10-Oct-2026 21:28:11.089) (total time: 2577ms):
+Trace[1908890056]: [2.577704137s] [2.577704137s] END
+I1010 21:28:17.527629       1 trace.go:236] Trace[2056359385]: "iptables save" (10-Oct-2026 21:28:15.056) (total time: 2223ms):
+Trace[2056359385]: [2.223464371s] [2.223464371s] END
+I1010 21:28:48.681415       1 trace.go:236] Trace[1041924746]: "iptables ChainExists" (10-Oct-2026 21:28:45.862) (total time: 2501ms):
+Trace[1041924746]: [2.501381927s] [2.501381927s] END
+I1010 21:28:48.679420       1 trace.go:236] Trace[586618101]: "iptables ChainExists" (10-Oct-2026 21:28:45.863) (total time: 2511ms):
+Trace[586618101]: [2.511317914s] [2.511317914s] END
+I1010 22:05:28.770243       1 trace.go:236] Trace[2145449032]: "iptables save" (10-Oct-2026 22:05:26.424) (total time: 2064ms):
+Trace[2145449032]: [2.064686463s] [2.064686463s] END
+I1010 22:05:45.499395       1 trace.go:236] Trace[288510373]: "iptables save" (10-Oct-2026 22:05:42.778) (total time: 2684ms):
+Trace[288510373]: [2.684593812s] [2.684593812s] END
+I1010 22:06:19.691990       1 trace.go:236] Trace[2089407073]: "iptables ChainExists" (10-Oct-2026 22:06:15.763) (total time: 3855ms):
+Trace[2089407073]: [3.855023663s] [3.855023663s] END
+I1010 22:06:19.691985       1 trace.go:236] Trace[1236348291]: "iptables ChainExists" (10-Oct-2026 22:06:15.762) (total time: 3847ms):
+Trace[1236348291]: [3.847361672s] [3.847361672s] END
+I1010 22:06:49.071694       1 trace.go:236] Trace[1325300307]: "iptables ChainExists" (10-Oct-2026 22:06:45.771) (total time: 2996ms):
+Trace[1325300307]: [2.996317783s] [2.996317783s] END
+I1010 22:06:49.074932       1 trace.go:236] Trace[1827250055]: "iptables ChainExists" (10-Oct-2026 22:06:45.762) (total time: 2701ms):
+Trace[1827250055]: [2.701085924s] [2.701085924s] END
+I1010 22:06:53.011803       1 trace.go:236] Trace[263406783]: "iptables save" (10-Oct-2026 22:06:49.075) (total time: 3230ms):
+Trace[263406783]: [3.230197754s] [3.230197754s] END
+I1010 22:06:57.117063       1 trace.go:236] Trace[1767408]: "iptables restore" (10-Oct-2026 22:06:53.620) (total time: 2249ms):
+Trace[1767408]: [2.249676755s] [2.249676755s] END
+I1010 22:07:18.946797       1 trace.go:236] Trace[1607619460]: "iptables ChainExists" (10-Oct-2026 22:07:15.822) (total time: 2891ms):
+Trace[1607619460]: [2.89194762s] [2.89194762s] END
+I1010 22:07:18.947757       1 trace.go:236] Trace[741424735]: "iptables ChainExists" (10-Oct-2026 22:07:15.828) (total time: 2885ms):
+Trace[741424735]: [2.885538653s] [2.885538653s] END
+I1010 22:07:53.124275       1 trace.go:236] Trace[1286396300]: "iptables ChainExists" (10-Oct-2026 22:07:47.473) (total time: 5333ms):
+Trace[1286396300]: [5.333438008s] [5.333438008s] END
+I1010 22:07:53.126791       1 trace.go:236] Trace[1633340874]: "iptables ChainExists" (10-Oct-2026 22:07:47.473) (total time: 5333ms):
+Trace[1633340874]: [5.333101652s] [5.333101652s] END
+I1010 22:08:19.253049       1 trace.go:236] Trace[1900266478]: "iptables ChainExists" (10-Oct-2026 22:08:16.125) (total time: 2807ms):
+Trace[1900266478]: [2.807228112s] [2.807228112s] END
+I1010 22:08:19.254295       1 trace.go:236] Trace[129973892]: "iptables ChainExists" (10-Oct-2026 22:08:16.126) (total time: 2806ms):
+Trace[129973892]: [2.806219013s] [2.806219013s] END
+I1010 22:08:49.281198       1 trace.go:236] Trace[168536918]: "iptables ChainExists" (10-Oct-2026 22:08:46.247) (total time: 2724ms):
+Trace[168536918]: [2.724663183s] [2.724663183s] END
+I1010 22:08:49.292304       1 trace.go:236] Trace[1957801126]: "iptables ChainExists" (10-Oct-2026 22:08:46.249) (total time: 2641ms):
+Trace[1957801126]: [2.641096516s] [2.641096516s] END
+I1010 22:19:18.026694       1 trace.go:236] Trace[1084433359]: "iptables ChainExists" (10-Oct-2026 22:19:15.928) (total time: 2097ms):
+Trace[1084433359]: [2.097894288s] [2.097894288s] END
+I1010 22:19:18.026826       1 trace.go:236] Trace[388992881]: "iptables ChainExists" (10-Oct-2026 22:19:15.928) (total time: 2098ms):
+Trace[388992881]: [2.098135793s] [2.098135793s] END
+I1010 22:20:22.055306       1 trace.go:236] Trace[701806004]: "iptables ChainExists" (10-Oct-2026 22:20:16.029) (total time: 5557ms):
+Trace[701806004]: [5.557227828s] [5.557227828s] END
+I1010 22:20:22.127392       1 trace.go:236] Trace[1209852083]: "iptables ChainExists" (10-Oct-2026 22:20:16.282) (total time: 5305ms):
+Trace[1209852083]: [5.305105474s] [5.305105474s] END
+I1010 22:20:51.242032       1 trace.go:236] Trace[2050344677]: "iptables ChainExists" (10-Oct-2026 22:20:45.882) (total time: 5315ms):
+Trace[2050344677]: [5.315731756s] [5.315731756s] END
+I1010 22:20:51.242570       1 trace.go:236] Trace[1287940644]: "iptables ChainExists" (10-Oct-2026 22:20:45.882) (total time: 5317ms):
+Trace[1287940644]: [5.317253341s] [5.317253341s] END
+I1010 22:36:18.933287       1 trace.go:236] Trace[936771544]: "iptables ChainExists" (10-Oct-2026 22:36:16.318) (total time: 2422ms):
+Trace[936771544]: [2.422442104s] [2.422442104s] END
+I1010 22:36:18.933812       1 trace.go:236] Trace[1385695452]: "iptables ChainExists" (10-Oct-2026 22:36:16.318) (total time: 2416ms):
+Trace[1385695452]: [2.416410851s] [2.416410851s] END
+I1010 22:37:19.155505       1 trace.go:236] Trace[2122567473]: "iptables ChainExists" (10-Oct-2026 22:37:15.988) (total time: 3027ms):
+Trace[2122567473]: [3.027459854s] [3.027459854s] END
+I1010 22:37:19.154831       1 trace.go:236] Trace[1705882052]: "iptables ChainExists" (10-Oct-2026 22:37:15.989) (total time: 2920ms):
+Trace[1705882052]: [2.920633559s] [2.920633559s] END
+I1010 22:38:18.161725       1 trace.go:236] Trace[666736332]: "iptables ChainExists" (10-Oct-2026 22:38:16.022) (total time: 2134ms):
+Trace[666736332]: [2.134995896s] [2.134995896s] END
+I1010 22:38:18.161892       1 trace.go:236] Trace[1096856363]: "iptables ChainExists" (10-Oct-2026 22:38:16.096) (total time: 2060ms):
+Trace[1096856363]: [2.060493316s] [2.060493316s] END
+I1010 22:38:20.561963       1 trace.go:236] Trace[1501222332]: "iptables save" (10-Oct-2026 22:38:18.161) (total time: 2027ms):
+Trace[1501222332]: [2.027895643s] [2.027895643s] END
+I1010 22:51:20.550082       1 trace.go:236] Trace[534481857]: "iptables ChainExists" (10-Oct-2026 22:51:16.796) (total time: 3676ms):
+Trace[534481857]: [3.676042478s] [3.676042478s] END
+I1010 22:51:20.554732       1 trace.go:236] Trace[900054962]: "iptables ChainExists" (10-Oct-2026 22:51:16.632) (total time: 3841ms):
+Trace[900054962]: [3.841120239s] [3.841120239s] END
+I1010 22:51:24.493192       1 trace.go:236] Trace[518363474]: "iptables save" (10-Oct-2026 22:51:20.550) (total time: 3661ms):
+Trace[518363474]: [3.661689693s] [3.661689693s] END
+I1010 22:51:29.333163       1 trace.go:236] Trace[1119305146]: "iptables restore" (10-Oct-2026 22:51:24.587) (total time: 4745ms):
+Trace[1119305146]: [4.74574865s] [4.74574865s] END
+I1010 22:51:39.855160       1 trace.go:236] Trace[134272403]: "iptables save" (10-Oct-2026 22:51:36.975) (total time: 2731ms):
+Trace[134272403]: [2.731261614s] [2.731261614s] END
+I1010 22:51:42.532422       1 trace.go:236] Trace[103062457]: "iptables restore" (10-Oct-2026 22:51:39.917) (total time: 2180ms):
+Trace[103062457]: [2.180023452s] [2.180023452s] END
+I1010 22:51:48.652405       1 trace.go:236] Trace[1541244263]: "iptables restore" (10-Oct-2026 22:51:45.459) (total time: 2377ms):
+Trace[1541244263]: [2.377790295s] [2.377790295s] END
+I1010 22:51:51.317807       1 trace.go:236] Trace[1456762879]: "iptables ChainExists" (10-Oct-2026 22:51:48.713) (total time: 2329ms):
+Trace[1456762879]: [2.329428487s] [2.329428487s] END
+I1010 22:52:19.516998       1 trace.go:236] Trace[1015543980]: "iptables ChainExists" (10-Oct-2026 22:52:15.877) (total time: 3402ms):
+Trace[1015543980]: [3.402075601s] [3.402075601s] END
+I1010 22:52:19.516998       1 trace.go:236] Trace[70797312]: "iptables ChainExists" (10-Oct-2026 22:52:15.876) (total time: 3402ms):
+Trace[70797312]: [3.402712757s] [3.402712757s] END
+I1010 22:53:24.563493       1 trace.go:236] Trace[956259264]: "iptables ChainExists" (10-Oct-2026 22:53:17.609) (total time: 6953ms):
+Trace[956259264]: [6.953718103s] [6.953718103s] END
+I1010 22:53:24.563550       1 trace.go:236] Trace[733917196]: "iptables ChainExists" (10-Oct-2026 22:53:17.610) (total time: 6952ms):
+Trace[733917196]: [6.952317455s] [6.952317455s] END
+I1010 22:55:20.397669       1 trace.go:236] Trace[583437837]: "iptables ChainExists" (10-Oct-2026 22:55:16.127) (total time: 4077ms):
+Trace[583437837]: [4.077506297s] [4.077506297s] END
+I1010 22:55:20.404605       1 trace.go:236] Trace[338107896]: "iptables ChainExists" (10-Oct-2026 22:55:16.128) (total time: 4078ms):
+Trace[338107896]: [4.078087766s] [4.078087766s] END
+I1010 22:56:50.640556       1 trace.go:236] Trace[2083025437]: "iptables ChainExists" (10-Oct-2026 22:56:45.764) (total time: 4663ms):
+Trace[2083025437]: [4.663304426s] [4.663304426s] END
+I1010 22:56:50.641835       1 trace.go:236] Trace[205129470]: "iptables ChainExists" (10-Oct-2026 22:56:45.967) (total time: 4448ms):
+Trace[205129470]: [4.44869513s] [4.44869513s] END
+I1010 23:00:27.467882       1 trace.go:236] Trace[1095310163]: "iptables ChainExists" (10-Oct-2026 23:00:23.641) (total time: 3653ms):
+Trace[1095310163]: [3.653113802s] [3.653113802s] END
+I1010 23:00:27.470319       1 trace.go:236] Trace[2135681260]: "iptables ChainExists" (10-Oct-2026 23:00:23.405) (total time: 3887ms):
+Trace[2135681260]: [3.88760396s] [3.88760396s] END
+I1010 23:01:19.798190       1 trace.go:236] Trace[1378169594]: "iptables ChainExists" (10-Oct-2026 23:01:16.032) (total time: 3521ms):
+Trace[1378169594]: [3.521650561s] [3.521650561s] END
+I1010 23:01:19.798822       1 trace.go:236] Trace[59228784]: "iptables ChainExists" (10-Oct-2026 23:01:16.020) (total time: 3532ms):
+Trace[59228784]: [3.532417496s] [3.532417496s] END
+I1010 23:01:50.543290       1 trace.go:236] Trace[943642025]: "iptables ChainExists" (10-Oct-2026 23:01:47.202) (total time: 3178ms):
+Trace[943642025]: [3.178298452s] [3.178298452s] END
+I1010 23:01:50.543016       1 trace.go:236] Trace[779155718]: "iptables ChainExists" (10-Oct-2026 23:01:47.505) (total time: 2877ms):
+Trace[779155718]: [2.877779462s] [2.877779462s] END
+I1010 23:02:18.112695       1 trace.go:236] Trace[1932611045]: "iptables ChainExists" (10-Oct-2026 23:02:16.005) (total time: 2063ms):
+Trace[1932611045]: [2.063963693s] [2.063963693s] END
+I1010 23:02:18.273333       1 trace.go:236] Trace[663594691]: "iptables ChainExists" (10-Oct-2026 23:02:15.922) (total time: 2144ms):
+Trace[663594691]: [2.144143777s] [2.144143777s] END
+I1010 23:13:17.829862       1 trace.go:236] Trace[929578281]: "DeltaFIFO Pop Process" ID:default/giropops-senhas-6wdsq,Depth:20,Reason:slow event handlers blocking the queue (10-Oct-2026 23:13:17.724) (total time: 100ms):
+Trace[929578281]: [100.923454ms] [100.923454ms] END
+I1010 23:13:18.387373       1 trace.go:236] Trace[359468482]: "iptables ChainExists" (10-Oct-2026 23:13:16.138) (total time: 2177ms):
+Trace[359468482]: [2.177633742s] [2.177633742s] END
+I1010 23:13:18.388829       1 trace.go:236] Trace[1632544150]: "iptables ChainExists" (10-Oct-2026 23:13:16.104) (total time: 2177ms):
+Trace[1632544150]: [2.177401005s] [2.177401005s] END
+I1010 23:13:48.482502       1 trace.go:236] Trace[248771100]: "iptables save" (10-Oct-2026 23:13:42.940) (total time: 5154ms):
+Trace[248771100]: [5.154063694s] [5.154063694s] END
+I1010 23:13:57.404797       1 trace.go:236] Trace[146584908]: "iptables save" (10-Oct-2026 23:13:53.477) (total time: 3867ms):
+Trace[146584908]: [3.867470035s] [3.867470035s] END
+I1010 23:14:00.709700       1 trace.go:236] Trace[859538310]: "iptables restore" (10-Oct-2026 23:13:57.581) (total time: 2206ms):
+Trace[859538310]: [2.206640236s] [2.206640236s] END
+I1010 23:14:18.490598       1 trace.go:236] Trace[1012741881]: "iptables ChainExists" (10-Oct-2026 23:14:15.914) (total time: 2465ms):
+Trace[1012741881]: [2.465132966s] [2.465132966s] END
+I1010 23:14:18.491030       1 trace.go:236] Trace[1803747341]: "iptables ChainExists" (10-Oct-2026 23:14:15.892) (total time: 2488ms):
+Trace[1803747341]: [2.488642491s] [2.488642491s] END
+I1011 00:00:48.414928       1 trace.go:236] Trace[1375916418]: "iptables ChainExists" (11-Oct-2026 00:00:46.062) (total time: 2258ms):
+Trace[1375916418]: [2.258946086s] [2.258946086s] END
+I1011 00:00:48.432615       1 trace.go:236] Trace[67376364]: "iptables ChainExists" (11-Oct-2026 00:00:46.062) (total time: 2263ms):
+Trace[67376364]: [2.26358455s] [2.26358455s] END
+I1011 00:01:23.374471       1 trace.go:236] Trace[788060336]: "iptables ChainExists" (11-Oct-2026 00:01:17.193) (total time: 5967ms):
+Trace[788060336]: [5.967652662s] [5.967652662s] END
+I1011 00:01:23.374159       1 trace.go:236] Trace[402832317]: "iptables ChainExists" (11-Oct-2026 00:01:17.193) (total time: 5966ms):
+Trace[402832317]: [5.966631244s] [5.966631244s] END
+I1011 00:01:58.517334       1 trace.go:236] Trace[258847701]: "iptables ChainExists" (11-Oct-2026 00:01:46.782) (total time: 11687ms):
+Trace[258847701]: [11.687767081s] [11.687767081s] END
+I1011 00:01:58.517061       1 trace.go:236] Trace[41328098]: "iptables ChainExists" (11-Oct-2026 00:01:46.789) (total time: 11685ms):
+Trace[41328098]: [11.685988229s] [11.685988229s] END
+I1011 00:02:19.049512       1 trace.go:236] Trace[1019680220]: "iptables ChainExists" (11-Oct-2026 00:02:15.940) (total time: 2647ms):
+Trace[1019680220]: [2.6471109s] [2.6471109s] END
+I1011 00:02:19.069471       1 trace.go:236] Trace[1066333713]: "iptables ChainExists" (11-Oct-2026 00:02:16.055) (total time: 2524ms):
+Trace[1066333713]: [2.52442946s] [2.52442946s] END
+I1011 00:02:52.948645       1 trace.go:236] Trace[165644767]: "iptables ChainExists" (11-Oct-2026 00:02:47.537) (total time: 5318ms):
+Trace[165644767]: [5.318889756s] [5.318889756s] END
+I1011 00:02:52.948565       1 trace.go:236] Trace[2145005870]: "iptables ChainExists" (11-Oct-2026 00:02:47.540) (total time: 5339ms):
+Trace[2145005870]: [5.3398868s] [5.3398868s] END
+I1011 00:06:24.714691       1 trace.go:236] Trace[953646257]: "iptables save" (11-Oct-2026 00:06:21.358) (total time: 3004ms):
+Trace[953646257]: [3.004852049s] [3.004852049s] END
+I1011 00:06:41.023887       1 trace.go:236] Trace[1017470750]: "iptables save" (11-Oct-2026 00:06:37.659) (total time: 3189ms):
+Trace[1017470750]: [3.189543397s] [3.189543397s] END
+I1011 00:07:20.487173       1 trace.go:236] Trace[1474085327]: "iptables ChainExists" (11-Oct-2026 00:07:15.966) (total time: 4401ms):
+Trace[1474085327]: [4.401342946s] [4.401342946s] END
+I1011 00:07:20.487521       1 trace.go:236] Trace[1479429328]: "iptables ChainExists" (11-Oct-2026 00:07:15.982) (total time: 4385ms):
+Trace[1479429328]: [4.38560694s] [4.38560694s] END
+I1011 00:20:50.673443       1 trace.go:236] Trace[584919148]: "iptables ChainExists" (11-Oct-2026 00:20:47.093) (total time: 3506ms):
+Trace[584919148]: [3.50613552s] [3.50613552s] END
+I1011 00:20:50.679560       1 trace.go:236] Trace[747138590]: "iptables ChainExists" (11-Oct-2026 00:20:47.093) (total time: 3560ms):
+Trace[747138590]: [3.560619227s] [3.560619227s] END
+I1011 00:21:18.353925       1 trace.go:236] Trace[362440993]: "iptables ChainExists" (11-Oct-2026 00:21:15.970) (total time: 2158ms):
+Trace[362440993]: [2.158395623s] [2.158395623s] END
+I1011 00:21:18.353925       1 trace.go:236] Trace[994165615]: "iptables ChainExists" (11-Oct-2026 00:21:15.972) (total time: 2156ms):
+Trace[994165615]: [2.156307488s] [2.156307488s] END
+I1011 00:21:51.505048       1 trace.go:236] Trace[127644744]: "iptables ChainExists" (11-Oct-2026 00:21:45.889) (total time: 5253ms):
+Trace[127644744]: [5.253554523s] [5.253554523s] END
+I1011 00:21:51.506452       1 trace.go:236] Trace[221921032]: "iptables ChainExists" (11-Oct-2026 00:21:45.889) (total time: 5253ms):
+Trace[221921032]: [5.253319733s] [5.253319733s] END
+I1011 00:22:21.656407       1 trace.go:236] Trace[1232539186]: "iptables ChainExists" (11-Oct-2026 00:22:17.541) (total time: 4066ms):
+Trace[1232539186]: [4.066199743s] [4.066199743s] END
+I1011 00:22:21.671652       1 trace.go:236] Trace[54762073]: "iptables ChainExists" (11-Oct-2026 00:22:17.542) (total time: 4128ms):
+Trace[54762073]: [4.128643688s] [4.128643688s] END
+I1011 00:22:51.022746       1 trace.go:236] Trace[1650353208]: "iptables ChainExists" (11-Oct-2026 00:22:46.423) (total time: 4599ms):
+Trace[1650353208]: [4.599567973s] [4.599567973s] END
+I1011 00:22:51.023126       1 trace.go:236] Trace[969139440]: "iptables ChainExists" (11-Oct-2026 00:22:46.423) (total time: 4469ms):
+Trace[969139440]: [4.469537658s] [4.469537658s] END
+I1011 00:22:56.838983       1 trace.go:236] Trace[107100125]: "iptables save" (11-Oct-2026 00:22:51.023) (total time: 5168ms):
+Trace[107100125]: [5.168396854s] [5.168396854s] END
+I1011 00:23:02.040930       1 trace.go:236] Trace[211638674]: "iptables restore" (11-Oct-2026 00:22:57.564) (total time: 4408ms):
+Trace[211638674]: [4.408000036s] [4.408000036s] END
+I1011 00:23:21.303524       1 trace.go:236] Trace[1201584514]: "iptables ChainExists" (11-Oct-2026 00:23:17.081) (total time: 4221ms):
+Trace[1201584514]: [4.221536963s] [4.221536963s] END
+I1011 00:23:21.364600       1 trace.go:236] Trace[1364643423]: "iptables ChainExists" (11-Oct-2026 00:23:17.081) (total time: 3687ms):
+Trace[1364643423]: [3.687537424s] [3.687537424s] END
+I1011 00:23:51.243082       1 trace.go:236] Trace[1618590366]: "iptables ChainExists" (11-Oct-2026 00:23:46.508) (total time: 4616ms):
+Trace[1618590366]: [4.616359863s] [4.616359863s] END
+I1011 00:23:51.243342       1 trace.go:236] Trace[77120172]: "iptables ChainExists" (11-Oct-2026 00:23:46.524) (total time: 4600ms):
+Trace[77120172]: [4.600443721s] [4.600443721s] END
+I1011 00:46:20.255413       1 trace.go:236] Trace[1121111732]: "iptables ChainExists" (11-Oct-2026 00:46:16.070) (total time: 3821ms):
+Trace[1121111732]: [3.821751069s] [3.821751069s] END
+I1011 00:46:20.256467       1 trace.go:236] Trace[438530632]: "iptables ChainExists" (11-Oct-2026 00:46:15.944) (total time: 3952ms):
+Trace[438530632]: [3.952184426s] [3.952184426s] END
+I1011 00:46:50.263092       1 trace.go:236] Trace[563930969]: "iptables ChainExists" (11-Oct-2026 00:46:46.836) (total time: 3330ms):
+Trace[563930969]: [3.330926248s] [3.330926248s] END
+I1011 00:46:50.287313       1 trace.go:236] Trace[1611797050]: "iptables ChainExists" (11-Oct-2026 00:46:46.836) (total time: 3331ms):
+Trace[1611797050]: [3.331099727s] [3.331099727s] END
+I1011 00:47:48.570812       1 trace.go:236] Trace[714822799]: "iptables ChainExists" (11-Oct-2026 00:47:46.018) (total time: 2539ms):
+Trace[714822799]: [2.539315068s] [2.539315068s] END
+I1011 00:47:48.578766       1 trace.go:236] Trace[248954316]: "iptables ChainExists" (11-Oct-2026 00:47:46.054) (total time: 2496ms):
+Trace[248954316]: [2.496308865s] [2.496308865s] END
+I1011 00:48:19.641309       1 trace.go:236] Trace[725422663]: "iptables ChainExists" (11-Oct-2026 00:48:15.921) (total time: 2497ms):
+Trace[725422663]: [2.497459486s] [2.497459486s] END
+I1011 00:48:19.640121       1 trace.go:236] Trace[354059917]: "iptables ChainExists" (11-Oct-2026 00:48:15.835) (total time: 2662ms):
+Trace[354059917]: [2.66249195s] [2.66249195s] END
+I1011 00:48:48.735033       1 trace.go:236] Trace[146035077]: "iptables ChainExists" (11-Oct-2026 00:48:45.885) (total time: 2616ms):
+Trace[146035077]: [2.616710295s] [2.616710295s] END
+I1011 00:48:48.735692       1 trace.go:236] Trace[930255716]: "iptables ChainExists" (11-Oct-2026 00:48:45.885) (total time: 2616ms):
+Trace[930255716]: [2.61672008s] [2.61672008s] END
+I1011 00:49:12.160418       1 trace.go:236] Trace[1560033976]: "iptables save" (11-Oct-2026 00:49:06.819) (total time: 5340ms):
+Trace[1560033976]: [5.340227935s] [5.340227935s] END
+I1011 00:49:15.253601       1 trace.go:236] Trace[737447164]: "iptables restore" (11-Oct-2026 00:49:12.309) (total time: 2577ms):
+Trace[737447164]: [2.57799507s] [2.57799507s] END
+I1011 00:49:18.425583       1 trace.go:236] Trace[1522508493]: "iptables ChainExists" (11-Oct-2026 00:49:15.770) (total time: 2274ms):
+Trace[1522508493]: [2.274584354s] [2.274584354s] END
+I1011 00:49:18.425867       1 trace.go:236] Trace[1106068857]: "iptables ChainExists" (11-Oct-2026 00:49:15.769) (total time: 2222ms):
+Trace[1106068857]: [2.222823191s] [2.222823191s] END
+I1011 00:50:50.787292       1 trace.go:236] Trace[1923618184]: "iptables ChainExists" (11-Oct-2026 00:50:46.648) (total time: 4077ms):
+Trace[1923618184]: [4.077534611s] [4.077534611s] END
+I1011 00:50:50.852696       1 trace.go:236] Trace[534453815]: "iptables ChainExists" (11-Oct-2026 00:50:46.179) (total time: 4511ms):
+Trace[534453815]: [4.511721308s] [4.511721308s] END
+I1011 00:52:22.528622       1 trace.go:236] Trace[507194051]: "iptables ChainExists" (11-Oct-2026 00:52:17.050) (total time: 4612ms):
+Trace[507194051]: [4.612802538s] [4.612802538s] END
+I1011 00:52:22.527943       1 trace.go:236] Trace[1697301024]: "iptables ChainExists" (11-Oct-2026 00:52:17.050) (total time: 4611ms):
+Trace[1697301024]: [4.611294044s] [4.611294044s] END
+I1011 01:00:23.317081       1 trace.go:236] Trace[890630563]: "iptables ChainExists" (11-Oct-2026 01:00:17.073) (total time: 5858ms):
+Trace[890630563]: [5.858630823s] [5.858630823s] END
+I1011 01:00:23.321374       1 trace.go:236] Trace[1935506465]: "iptables ChainExists" (11-Oct-2026 01:00:17.083) (total time: 5847ms):
+Trace[1935506465]: [5.847374266s] [5.847374266s] END
+I1011 01:00:47.815378       1 trace.go:236] Trace[228228868]: "iptables ChainExists" (11-Oct-2026 01:00:45.762) (total time: 2003ms):
+Trace[228228868]: [2.00373842s] [2.00373842s] END
+I1011 02:02:13.880880       1 trace.go:236] Trace[689684434]: "iptables save" (11-Oct-2026 02:02:09.134) (total time: 4686ms):
+Trace[689684434]: [4.686199603s] [4.686199603s] END
+I1011 02:02:49.993766       1 trace.go:236] Trace[1411000921]: "iptables ChainExists" (11-Oct-2026 02:02:46.326) (total time: 3350ms):
+Trace[1411000921]: [3.35013078s] [3.35013078s] END
+I1011 02:02:50.012592       1 trace.go:236] Trace[347111685]: "iptables ChainExists" (11-Oct-2026 02:02:46.350) (total time: 3328ms):
+Trace[347111685]: [3.328709723s] [3.328709723s] END
+I1011 02:03:19.517637       1 trace.go:236] Trace[1514884955]: "iptables ChainExists" (11-Oct-2026 02:03:16.155) (total time: 3070ms):
+Trace[1514884955]: [3.07079984s] [3.07079984s] END
+I1011 02:03:19.711836       1 trace.go:236] Trace[1909119532]: "iptables ChainExists" (11-Oct-2026 02:03:16.156) (total time: 3039ms):
+Trace[1909119532]: [3.039572067s] [3.039572067s] END
+I1011 03:00:49.403695       1 trace.go:236] Trace[624365140]: "iptables ChainExists" (11-Oct-2026 03:00:46.786) (total time: 2572ms):
+Trace[624365140]: [2.572721332s] [2.572721332s] END
+I1011 03:00:49.407365       1 trace.go:236] Trace[1478209137]: "iptables ChainExists" (11-Oct-2026 03:00:46.786) (total time: 2568ms):
+Trace[1478209137]: [2.5686942s] [2.5686942s] END
+I1011 03:01:49.837008       1 trace.go:236] Trace[2055133929]: "iptables ChainExists" (11-Oct-2026 03:01:45.855) (total time: 3093ms):
+Trace[2055133929]: [3.093566254s] [3.093566254s] END
+I1011 03:01:49.835763       1 trace.go:236] Trace[2129863487]: "iptables ChainExists" (11-Oct-2026 03:01:45.855) (total time: 3093ms):
+Trace[2129863487]: [3.093775712s] [3.093775712s] END
+I1011 03:02:19.081132       1 trace.go:236] Trace[1657719643]: "iptables ChainExists" (11-Oct-2026 03:02:16.383) (total time: 2303ms):
+Trace[1657719643]: [2.303811288s] [2.303811288s] END
+I1011 03:02:19.087797       1 trace.go:236] Trace[2056414317]: "iptables ChainExists" (11-Oct-2026 03:02:16.383) (total time: 2307ms):
+Trace[2056414317]: [2.307882554s] [2.307882554s] END
+I1013 08:07:23.286666       1 trace.go:236] Trace[407426021]: "iptables ChainExists" (13-Oct-2026 08:07:16.813) (total time: 6282ms):
+Trace[407426021]: [6.282561969s] [6.282561969s] END
+I1013 08:07:23.288275       1 trace.go:236] Trace[369682477]: "iptables ChainExists" (13-Oct-2026 08:07:16.816) (total time: 6278ms):
+Trace[369682477]: [6.278823725s] [6.278823725s] END
+I1015 10:15:18.776303       1 trace.go:236] Trace[700430255]: "iptables ChainExists" (15-Oct-2026 10:15:16.636) (total time: 2139ms):
+Trace[700430255]: [2.139579164s] [2.139579164s] END
+I1015 10:15:18.806017       1 trace.go:236] Trace[1590427185]: "iptables ChainExists" (15-Oct-2026 10:15:16.623) (total time: 2182ms):
+Trace[1590427185]: [2.182708839s] [2.182708839s] END
+I1015 10:15:43.582137       1 trace.go:236] Trace[636587849]: "iptables save" (15-Oct-2026 10:15:39.577) (total time: 3894ms):
+Trace[636587849]: [3.894717023s] [3.894717023s] END
+I1016 03:00:21.029471       1 trace.go:236] Trace[1027514417]: "iptables ChainExists" (16-Oct-2026 03:00:16.372) (total time: 4580ms):
+Trace[1027514417]: [4.580741541s] [4.580741541s] END
+I1016 03:00:21.029580       1 trace.go:236] Trace[1646222155]: "iptables ChainExists" (16-Oct-2026 03:00:16.372) (total time: 4540ms):
+Trace[1646222155]: [4.540146965s] [4.540146965s] END
+I1016 03:02:21.309571       1 trace.go:236] Trace[1944924793]: "iptables ChainExists" (16-Oct-2026 03:02:16.892) (total time: 4416ms):
+Trace[1944924793]: [4.416935064s] [4.416935064s] END
+I1016 03:02:21.304720       1 trace.go:236] Trace[997214922]: "iptables ChainExists" (16-Oct-2026 03:02:16.892) (total time: 4339ms):
+Trace[997214922]: [4.33953612s] [4.33953612s] END
+I1016 03:02:49.706921       1 trace.go:236] Trace[2010329796]: "iptables ChainExists" (16-Oct-2026 03:02:46.477) (total time: 2259ms):
+Trace[2010329796]: [2.259479956s] [2.259479956s] END
+I1016 03:02:49.708341       1 trace.go:236] Trace[1135744476]: "iptables ChainExists" (16-Oct-2026 03:02:46.476) (total time: 2261ms):
+Trace[1135744476]: [2.261393766s] [2.261393766s] END
+I1016 03:03:18.669512       1 trace.go:236] Trace[1337858546]: "iptables ChainExists" (16-Oct-2026 03:03:15.952) (total time: 2714ms):
+Trace[1337858546]: [2.714741418s] [2.714741418s] END
+I1016 03:03:18.669633       1 trace.go:236] Trace[886428402]: "iptables ChainExists" (16-Oct-2026 03:03:15.961) (total time: 2705ms):
+Trace[886428402]: [2.705938027s] [2.705938027s] END
+I1016 07:00:19.962200       1 trace.go:236] Trace[807499879]: "iptables ChainExists" (16-Oct-2026 07:00:15.853) (total time: 3991ms):
+Trace[807499879]: [3.991424345s] [3.991424345s] END
+I1016 07:00:19.962512       1 trace.go:236] Trace[1587422583]: "iptables ChainExists" (16-Oct-2026 07:00:15.853) (total time: 3991ms):
+Trace[1587422583]: [3.991729754s] [3.991729754s] END
+I1016 17:00:18.013831       1 trace.go:236] Trace[1976062497]: "iptables ChainExists" (16-Oct-2026 17:00:15.762) (total time: 2251ms):
+Trace[1976062497]: [2.251407546s] [2.251407546s] END
+I1016 17:00:18.014165       1 trace.go:236] Trace[315277333]: "iptables ChainExists" (16-Oct-2026 17:00:15.763) (total time: 2250ms):
+Trace[315277333]: [2.250881638s] [2.250881638s] END
+I0915 23:09:23.846358       1 server_others.go:72] "Using iptables proxy"
+I0915 23:09:23.858172       1 server.go:1050] "Successfully retrieved node IP(s)" IPs=["192.168.0.122"]
+I0915 23:09:23.861250       1 conntrack.go:118] "Set sysctl" entry="net/netfilter/nf_conntrack_max" value=131072
+I0915 23:09:23.861343       1 conntrack.go:58] "Setting nf_conntrack_max" nfConntrackMax=131072
+I0915 23:09:23.861499       1 conntrack.go:118] "Set sysctl" entry="net/netfilter/nf_conntrack_tcp_timeout_established" value=86400
+I0915 23:09:23.861600       1 conntrack.go:118] "Set sysctl" entry="net/netfilter/nf_conntrack_tcp_timeout_close_wait" value=3600
+I0915 23:09:25.024069       1 server.go:652] "kube-proxy running in dual-stack mode" primary ipFamily="IPv4"
+I0915 23:09:25.024106       1 server_others.go:168] "Using iptables Proxier"
+I0915 23:09:25.027088       1 server_others.go:512] "Detect-local-mode set to ClusterCIDR, but no cluster CIDR for family" ipFamily="IPv6"
+I0915 23:09:25.027109       1 server_others.go:529] "Defaulting to no-op detect-local"
+I0915 23:09:25.027138       1 proxier.go:245] "Setting route_localnet=1 to allow node-ports on localhost; to change this either disable iptables.localhostNodePorts (--iptables-localhost-nodeports) or set nodePortAddresses (--nodeport-addresses) to filter loopback addresses"
+I0915 23:09:25.027557       1 server.go:865] "Version info" version="v1.29.15"
+I0915 23:09:25.027574       1 server.go:867] "Golang settings" GOGC="" GOMAXPROCS="" GOTRACEBACK=""
+I0915 23:09:25.030084       1 config.go:188] "Starting service config controller"
+I0915 23:09:25.030204       1 shared_informer.go:311] Waiting for caches to sync for service config
+I0915 23:09:25.030296       1 config.go:97] "Starting endpoint slice config controller"
+I0915 23:09:25.030337       1 shared_informer.go:311] Waiting for caches to sync for endpoint slice config
+I0915 23:09:25.030949       1 config.go:315] "Starting node config controller"
+I0915 23:09:25.031658       1 shared_informer.go:311] Waiting for caches to sync for node config
+I0915 23:09:25.130642       1 shared_informer.go:318] Caches are synced for service config
+I0915 23:09:25.130669       1 shared_informer.go:318] Caches are synced for endpoint slice config
+I0915 23:09:25.131786       1 shared_informer.go:318] Caches are synced for node config
+I0928 07:00:28.907346       1 trace.go:236] Trace[121186541]: "iptables ChainExists" (28-Sep-2026 07:00:25.043) (total time: 3332ms):
+Trace[121186541]: [3.332082887s] [3.332082887s] END
+I0928 07:00:28.907434       1 trace.go:236] Trace[1804173417]: "iptables ChainExists" (28-Sep-2026 07:00:25.043) (total time: 3395ms):
+Trace[1804173417]: [3.395902841s] [3.395902841s] END
+E0930 04:16:24.715927       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.EndpointSlice: unknown (get endpointslices.discovery.k8s.io)
+E0930 04:16:24.716234       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Service: unknown (get services)
+E0930 04:16:24.716837       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Node: unknown (get nodes)
+E0930 09:03:35.906363       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Service: unknown (get services)
+E0930 09:03:35.910286       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.EndpointSlice: unknown (get endpointslices.discovery.k8s.io)
+E0930 09:03:35.930274       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Node: unknown (get nodes)
+E1001 12:45:21.040585       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.EndpointSlice: unknown (get endpointslices.discovery.k8s.io)
+E1001 16:49:05.691508       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Node: unknown (get nodes)
+E1001 16:49:05.691778       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.EndpointSlice: unknown (get endpointslices.discovery.k8s.io)
+E1001 22:24:22.826205       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.EndpointSlice: unknown (get endpointslices.discovery.k8s.io)
+E1001 22:24:22.857244       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Service: unknown (get services)
+E1001 22:24:23.094162       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Node: unknown (get nodes)
+E1002 00:37:24.247456       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.EndpointSlice: unknown (get endpointslices.discovery.k8s.io)
+E1002 01:16:24.002710       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Node: unknown (get nodes)
+E1002 01:16:24.005163       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.EndpointSlice: unknown (get endpointslices.discovery.k8s.io)
+E1002 01:16:24.005281       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Service: unknown (get services)
+E1002 06:12:29.610204       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Service: unknown (get services)
+E1002 20:09:37.055203       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Node: unknown (get nodes)
+E1002 20:09:37.626706       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Service: unknown (get services)
+E1002 20:09:37.628591       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.EndpointSlice: unknown (get endpointslices.discovery.k8s.io)
+E1003 02:04:44.724324       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Node: unknown (get nodes)
+E1003 02:04:44.725224       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Service: unknown (get services)
+E1003 02:04:44.725576       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.EndpointSlice: unknown (get endpointslices.discovery.k8s.io)
+E1003 03:28:43.811231       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Service: unknown (get services)
+E1003 03:28:43.841038       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.EndpointSlice: unknown (get endpointslices.discovery.k8s.io)
+E1003 03:28:43.841208       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Node: unknown (get nodes)
+E1003 12:11:08.620842       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Service: unknown (get services)
+E1003 12:11:08.623576       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.EndpointSlice: unknown (get endpointslices.discovery.k8s.io)
+E1003 12:11:08.624709       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Node: unknown (get nodes)
+E1003 17:44:03.113482       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.EndpointSlice: unknown (get endpointslices.discovery.k8s.io)
+E1003 18:11:24.632490       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Node: unknown (get nodes)
+E1003 18:11:24.634052       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Service: unknown (get services)
+E1003 18:11:24.640889       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.EndpointSlice: unknown (get endpointslices.discovery.k8s.io)
+E1003 21:26:10.389879       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.Node: unknown (get nodes)
+E1003 21:26:10.390515       1 reflector.go:147] k8s.io/client-go@v0.0.0/tools/cache/reflector.go:229: Failed to watch *v1.EndpointSlice: unknown (get endpointslices.discovery.k8s.io)

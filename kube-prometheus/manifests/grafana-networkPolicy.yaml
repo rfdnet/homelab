@@ -19,6 +19,9 @@ spec:
     ports:
     - port: 3000
       protocol: TCP
+  # Temporary: allow all ingress (useful for testing ingress-nginx reachability).
+  # Replace or tighten this rule after validation.
+  - {}
   podSelector:
     matchLabels:
       app.kubernetes.io/component: grafana

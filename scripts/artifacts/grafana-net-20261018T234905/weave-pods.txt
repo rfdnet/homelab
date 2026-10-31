@@ -1,0 +1,3 @@
+NAME              READY   STATUS    RESTARTS   AGE   IP              NODE      NOMINATED NODE   READINESS GATES
+weave-net-6sqjp   2/2     Running   0          14d   192.168.0.122   mosca-2   <none>           <none>
+weave-net-s9zft   2/2     Running   0          14d   192.168.0.121   mosca-1   <none>           <none>

@@ -12,4 +12,11 @@ stringData:
   grafana.ini: |
     [date_formats]
     default_timezone = UTC
-type: Opaque
+
+    [server]
+    protocol = http
+    http_addr = 
+    http_port = 3000
+    domain = grafana.home
+    root_url = http://grafana.home/
+    enforce_domain = true

@@ -4,7 +4,7 @@ metadata:
   name: ingress-nginx
   labels:
     app.kubernetes.io/name: ingress-nginx
-    app.kubernetes.io/part-of: ingress-nginx
+    app.kubernetes.io/component: controller
 ---
 apiVersion: v1
 kind: ServiceAccount
@@ -28,18 +28,24 @@ rules:
   - apiGroups: [""]
     resources: ["services"]
     verbs: ["get", "list", "watch"]
+  - apiGroups: [""]
+    resources: ["events"]
+    verbs: ["create", "patch"]
+  - apiGroups: ["networking.k8s.io"]
+    resources: ["ingressclasses"]
+    verbs: ["get", "list", "watch"]
   - apiGroups: ["networking.k8s.io"]
     resources: ["ingresses"]
     verbs: ["get", "list", "watch"]
   - apiGroups: ["networking.k8s.io"]
     resources: ["ingresses/status"]
     verbs: ["update"]
-  - apiGroups: ["networking.k8s.io"]
-    resources: ["ingressclasses"]
-    verbs: ["get", "list", "watch"]
   - apiGroups: ["discovery.k8s.io"]
     resources: ["endpointslices"]
     verbs: ["get", "list", "watch"]
+  - apiGroups: ["coordination.k8s.io"]
+    resources: ["leases"]
+    verbs: ["get", "list", "watch", "create", "update"]
 ---
 apiVersion: rbac.authorization.k8s.io/v1
 kind: ClusterRoleBinding
@@ -65,16 +71,20 @@ metadata:
     app.kubernetes.io/name: ingress-nginx
     app.kubernetes.io/component: controller
 spec:
-  type: NodePort
+  type: LoadBalancer
+  externalTrafficPolicy: Local
+  # loadBalancerIP removido para liberar o 192.168.0.180 exclusivamente para o Grafana
   ports:
     - name: http
       port: 80
       targetPort: http
       nodePort: 32673
+      protocol: TCP
     - name: https
       port: 443
       targetPort: https
       nodePort: 32540
+      protocol: TCP
   selector:
     app.kubernetes.io/name: ingress-nginx
     app.kubernetes.io/component: controller
@@ -98,11 +108,12 @@ spec:
         app.kubernetes.io/name: ingress-nginx
         app.kubernetes.io/component: controller
     spec:
-      hostNetwork: true
       serviceAccountName: ingress-nginx
+      nodeSelector:
+        kubernetes.io/hostname: mosca-2
       containers:
         - name: controller
-          image: registry.k8s.io/ingress-nginx/controller:v1.10.1
+          image: registry.k8s.io/ingress-nginx/controller:v1.8.1
           imagePullPolicy: IfNotPresent
           env:
             - name: POD_NAME
@@ -116,8 +127,13 @@ spec:
           ports:
             - name: http
               containerPort: 80
+              protocol: TCP
             - name: https
               containerPort: 443
+              protocol: TCP
+            - name: health
+              containerPort: 10254
+              protocol: TCP
           readinessProbe:
             httpGet:
               path: /healthz
@@ -137,4 +153,8 @@ spec:
             periodSeconds: 10
             timeoutSeconds: 1
             successThreshold: 1
-            failureThreshold: 3
+            failureThreshold: 5
+          lifecycle:
+            preStop:
+              exec:
+                command: ["/wait-shutdown"]

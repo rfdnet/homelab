@@ -1,0 +1,48 @@
+apiVersion: v1
+items:
+- addressType: IPv4
+  apiVersion: discovery.k8s.io/v1
+  endpoints:
+  - addresses:
+    - 10.44.0.10
+    conditions:
+      ready: true
+      serving: true
+      terminating: false
+    nodeName: mosca-2
+    targetRef:
+      kind: Pod
+      name: grafana-7b58b5c7dc-fk8hk
+      namespace: monitoring
+      uid: 3be73288-270f-49a1-a939-07a434e59446
+  kind: EndpointSlice
+  metadata:
+    annotations:
+      endpoints.kubernetes.io/last-change-trigger-time: "2026-10-19T01:45:44Z"
+    creationTimestamp: "2026-10-19T01:45:44Z"
+    generateName: grafana-
+    generation: 1
+    labels:
+      app.kubernetes.io/component: grafana
+      app.kubernetes.io/name: grafana
+      app.kubernetes.io/part-of: kube-prometheus
+      endpointslice.kubernetes.io/managed-by: endpointslice-controller.k8s.io
+      kubernetes.io/service-name: grafana
+    name: grafana-8w4fn
+    namespace: monitoring
+    ownerReferences:
+    - apiVersion: v1
+      blockOwnerDeletion: true
+      controller: true
+      kind: Service
+      name: grafana
+      uid: e9d5b8b6-7182-4700-a5f3-998c9ba15f89
+    resourceVersion: "28867681"
+    uid: ba512a6a-c00a-4fd3-8895-074336889e69
+  ports:
+  - name: http
+    port: 3000
+    protocol: TCP
+kind: List
+metadata:
+  resourceVersion: ""
