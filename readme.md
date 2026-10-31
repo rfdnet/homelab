@@ -1,57 +1,61 @@
-# 🌐 Kubernetes Internet Speedtest Exporter
+# 🌐 K8s Medidor Link & Observability
 
-Monitoramento automatizado de velocidade de internet (Download, Upload e Latência) rodando em um cluster Kubernetes, integrado com Prometheus (`PodMonitor`) e visualizado através de um dashboard customizado no Grafana.
-
----
-
-## 🏗️ Arquitetura e Funcionamento
-
-1. **Geração dos Dados (`CronJob`)**:
-   * Um CronJob executa periodicamente testes de velocidade e grava as métricas no formato estruturado do Prometheus (`.prom`).
-   * Os dados são salvos em um **Volume Persistente Compartilhado (PVC)** montado via NFS (`speedtest-metrics-pvc`).
-
-2. **Exposição HTTP (`Nginx Sidecar`)**:
-   * Um pod dedicado (`speedtest-exporter-http`) executa um servidor Nginx que lê o arquivo `.prom` estático gerado pelo CronJob e o expõe via HTTP.
-   * O cabeçalho de resposta é configurado estritamente como `Content-Type: text/plain; version=0.0.4; charset=utf-8` para atender às exigências do Prometheus.
-
-3. **Coleta de Métricas (`PodMonitor`)**:
-   * Um recurso **`PodMonitor`** (`speedtest-pod-monitor`) instalado no namespace `monitoring` aponta diretamente para o pod do Nginx no namespace `internet-check-home`.
-   * **Seletor de Alvo**: `App: speedtest-exporter-http`
-   * **Endpoint**: `/speedtest.prom` (a cada 60 segundos).
-
-4. **Visualização (`Grafana`)**:
-   * Dashboard configurado com medidores (*Big Numbers / Gauges*) para o estado atual e gráficos de linha temporais.
-   * **Métricas Principais**:
-     * `internet_download_bps` (convertida automaticamente no Grafana para `Mb/s`).
-     * `internet_upload_bps` (convertida automaticamente no Grafana para `Mb/s`).
-     * `internet_ping_ms` (exibida em `ms`).
+This repository manages the infrastructure and essential manifests for operating a Kubernetes cluster focused on **infrastructure monitoring**, **automated internet speed collection**, **local network load balancing (MetalLB)**, and **incoming traffic routing (Ingress NGINX)**.
 
 ---
 
-## 🛠️ Validação Rápida no Cluster
+## 🏗️ General Architecture of the Environment
 
-* **Verificar o PodMonitor**:
-  ```bash
-  kubectl get podmonitor -A
+1. **Central Monitoring (`kube-prometheus`)**:
+   - Base stack of the Prometheus Operator, Node Exporter, Kube-State-Metrics, and Grafana for observability of nodes, pods, and cluster resources.
+   - Grafana data persistence is mapped to external NFS volumes and customized for high stability.
 
+2. **Internet Speedtest Module (`internet-check`)**:
+   - **Metric Generation (`CronJob`)**: Periodically runs speed tests and exports structured metrics (`.prom`) to a Shared Persistent Volume (PVC via NFS).
+   - **HTTP Exposure (`Nginx Sidecar`)**: A dedicated pod exposes the static `.prom` file with the strict header required by Prometheus (`Content-Type: text/plain; version=0.0.4; charset=utf-8`).
+   - **Collection (`PodMonitor`)**: Prometheus scrapes the endpoint every 60 seconds.
 
+3. **Networking and Routing (`MetalLB` & `Ingress NGINX`)**:
+   - **MetalLB**: Native implementation (`metallb-native.yaml`) integrated with an IP range from the residential/lab network (`metallb-config.yaml`).
+   - **Ingress NGINX**: Controller responsible for balancing and routing external traffic to internal services (such as the Grafana dashboard at `http://grafana.home`).
 
+---
 
-# K8s Medidor Link & Observabilidade
+## 📂 Repository Directory Structure
 
-Este repositório contém a infraestrutura e os manifestos Kubernetes essenciais para o funcionamento do ambiente de monitoramento (Prometheus e Grafana), balanceamento de rede (MetalLB e Ingress NGINX) e da aplicação de teste de velocidade de internet (`internet-check`).
+| Directory / File | Description |
+| :--- | :--- |
+| **`dashboards/`** | JSON exports of all Grafana dashboards (Node Exporter, Speedtest, Kubernetes Cluster, etc.). |
+| **`ingress-nginx/`** | Deployment manifests for the NGINX Ingress Controller in the cluster. |
+| **`internet-check/`** | Complete set of manifests for the speedtest application (`cronjob.yaml`, `deployment.yaml`, `pvc.yaml`, `service-monitor.yaml`, conversion script, etc.). |
+| **`kube-prometheus/`** | Full Prometheus Operator stack and custom Grafana/Prometheus configuration manifests under `kube-prometheus/manifests/`. |
+| **`metallb/`** | IP pool configuration, L2 announcement, and native MetalLB installation. |
+| **`scripts/`** | Utility tools for diagnostics and automation (including the network data collection script and `.pcap` debugging files). |
+| **`ingress-nginx-lb.yaml`** | LoadBalancer service configuration exposing the NGINX Ingress in the local network. |
+| **`grafana.db.backup`** | Offline backup snapshot of the Grafana SQLite database. |
 
-## 📂 Estrutura de Manifestos Essenciais
+---
 
-| Arquivo / Manifesto | Caminho (Path) | Descrição |
+## 📋 Essential Manifest Inventory
+
+| Component | Path | Main Function |
 | :--- | :--- | :--- |
-| **Ingress LB** | `ingress-nginx-lb.yaml` | Configuração de balanceamento e roteamento de tráfego de entrada. |
-| **NFS Provisioner** | `internet-check/nfs-provisioner.yaml` | Provedor de armazenamento em rede para persistência de dados. |
-| **Speedtest Script** | `internet-check/speedtest-script-cm.yaml` | ConfigMap com o script de coleta de métricas de internet. |
-| **Grafana Deployment** | `kube-prometheus/manifests/grafana-deployment.yaml` | Deployment oficial do Grafana integrado ao volume NFS. |
-| **Grafana PVC** | `kube-prometheus/manifests/grafana-pvc.yaml` | Solicitação de volume persistente para o painel de visualização. |
-| **Grafana Ingress** | `kube-prometheus/manifests/grafana-ingress.yaml` | Rota de acesso via domínio local (`http://grafana.home`). |
-| **Grafana Admin Secret** | `kube-prometheus/manifests/grafana-admin-secret.yaml` | Credenciais de acesso protegidas por Secret. |
-| **Prometheus Instance** | `kube-prometheus/manifests/prometheus-prometheus.yaml` | Configuração do coletor de métricas do cluster. |
-| **MetalLB Native** | `metallb/metallb-native.yaml` | Implementação do MetalLB para serviços LoadBalancer. |
-| **MetalLB Config** | `metallb/metallb-config.yaml` | Pool de IPs atribuídos à rede local pelo MetalLB. |
+| **Ingress LB** | `ingress-nginx-lb.yaml` | Exposes the Ingress Controller via a local LoadBalancer IP. |
+| **Speedtest Script** | `internet-check/speedtest-script-cm.yaml` | ConfigMap containing the logic for extracting speed test data. |
+| **Grafana Deployment** | `kube-prometheus/manifests/grafana-deployment.yaml` | Custom Grafana deployment fixed to a specific node with a dedicated NFS subpath. |
+| **Grafana PVC** | `kube-prometheus/manifests/grafana-pvc.yaml` | Persistent volume for saving panel preferences and state. |
+| **Grafana Ingress** | `kube-prometheus/manifests/grafana-ingress.yaml` | Local HTTP route (`http://grafana.home`) for Grafana access. |
+| **Grafana Admin Secret** | `kube-prometheus/manifests/grafana-admin-secret.yaml` | Protects the initial administrative credentials. |
+| **Prometheus Instance** | `kube-prometheus/manifests/prometheus-prometheus.yaml` | Main configuration for the metrics collection engine. |
+| **MetalLB Config** | `metallb/metallb-config.yaml` | Definition of the IP range assigned to cluster services. |
+
+---
+
+## 🛠️ Quick Cluster Validation
+
+To verify whether the internet monitoring resources and the `PodMonitor` selectors are active in the cluster, run:
+
+```bash
+kubectl get podmonitor -A
+kubectl get pods -n internet-check-home
+```
