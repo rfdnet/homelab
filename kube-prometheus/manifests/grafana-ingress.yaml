@@ -17,3 +17,13 @@ spec:
             name: grafana
             port:
               number: 3000
+  - host: ""  # <--- Regra Catch-All para aceitar acesso direto por IP
+    http:
+      paths:
+      - path: /
+        pathType: Prefix
+        backend:
+          service:
+            name: grafana
+            port:
+              number: 3000
