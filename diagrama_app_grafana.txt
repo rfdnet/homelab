@@ -1,0 +1,50 @@
+Diagrama de como funciona a aplicação grafana no meu cluster : 
+
+[ Navegador / curl na Rede Local ]
+                 │
+                 │ http://grafana.home
+                 ▼
+┌──────────────────────────────────────────────────────────┐
+│  DNS Local (Pi-hole / hosts)                             │
+│  grafana.home  ──► 192.168.0.182                         │
+└───────────────────────────┬──────────────────────────────┘
+                            ▼
+┌──────────────────────────────────────────────────────────┐
+│  MetalLB (L2 / IP Compartilhado: 192.168.0.182)          │
+└───────────────────────────┬──────────────────────────────┘
+                            ▼
+┌──────────────────────────────────────────────────────────┐
+│  ingress-nginx-controller (L7 / HTTP-HTTPS)              │
+│  Lê cabeçalho: Host: grafana.home                        │
+└───────────────────────────┬──────────────────────────────┘
+                            ▼
+┌──────────────────────────────────────────────────────────┐
+│  Namespace: monitoring                                   │
+│                                                          │
+│  Ingress: grafana (class: nginx)                         │
+│     │                                                    │
+│     ▼                                                    │
+│  Service: grafana (ClusterIP)                            │
+│     │                                                    │
+│     ▼                                                    │
+│  Pod: grafana-6f9f9cdc78-cszpw  (Node: mosca-2)          │
+│  IP: 10.36.0.22  |  Status: 1/1 Running (0 restarts)     │
+│     │                                    │               │
+│     │ (consulta métricas)                │ (persiste     │
+│     ▼                                    │  dashboards)  │
+│  Prometheus (prometheus-k8s-0 / 1)       │               │
+│  e demais exporters do monitoring        │               │
+│                                          ▼               │
+│                              PVC: grafana-pvc            │
+│                              (1Gi | RWO | nfs-client)    │
+└──────────────────────────────────────────┬───────────────┘
+                                           ▼
+┌──────────────────────────────────────────────────────────┐
+│  PV: pvc-f1f8b694-d744-43ab-aa02-259c961ca31b            │
+│  Reclaim Policy: Delete  |  StorageClass: nfs-client     │
+└──────────────────────────────────────────┬───────────────┘
+                                           ▼
+┌──────────────────────────────────────────────────────────┐
+│  TrueNAS (VM 200 — "lesma" via NFS)                      │
+│  Armazena dashboards, usuários e configs do Grafana      │
+└──────────────────────────────────────────────────────────┘
