@@ -1,0 +1,30 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: kube-prometheus
+  namespace: argocd
+  finalizers:
+    - resources-finalizer.argocd.argoproj.io
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/rfdnet/homelab.git
+    targetRevision: main
+    path: kube-prometheus/manifests
+    directory:
+      recurse: false
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: monitoring
+  syncPolicy:
+    syncOptions:
+      - CreateNamespace=false
+      - ServerSideApply=true
+      - Prune=false
+  ignoreDifferences:
+    - group: ""
+      kind: Secret
+      namespace: monitoring
+      name: grafana-datasources
+      jsonPointers:
+        - /data
