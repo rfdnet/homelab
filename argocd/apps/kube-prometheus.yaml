@@ -20,7 +20,7 @@ spec:
     syncOptions:
       - CreateNamespace=false
       - ServerSideApply=true
-      - Prune=false
+      - Prune=true
   ignoreDifferences:
     - group: ""
       kind: Secret
