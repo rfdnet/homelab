@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hello-app-deployment
+  namespace: hello-app
+
+spec:
+  replicas: 3
+  
+  selector:
+    matchLabels:
+      app: hello-app
+
+  template:
+    metadata:
+      labels:
+        app: hello-app
+
+# pod spec ...it defines the container and its properties
+    spec:
+      containers:
+        - name: hello-world-app
+          image: nginx:latest
+          ports:
+            - containerPort: 80
