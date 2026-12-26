@@ -3,13 +3,10 @@ kind: Application
 metadata:
   name: hello-app
   namespace: argocd
-  # Opcional: garante que deletar a Application também remova os recursos no cluster
-  # finalizers:
-  #   - resources-finalizer.argocd.argoproj.io
 spec:
   project: default
   source:
-    repoURL: https://github.com/rfdnet/k8s-medidor-link.git
+    repoURL: https://github.com/rfdnet/homelab.git
     targetRevision: main
     path: hello-world
   destination:
