@@ -34,11 +34,11 @@ spec:
         - name: grafana
           resources:
             requests:
-              cpu: 50m
-              memory: 128Mi
+              cpu: 100m
+              memory: 256Mi
             limits:
-              cpu: 300m
-              memory: 512Mi
+              cpu: 500m
+              memory: 768Mi
 
           image: grafana/grafana:13.1.3
           securityContext:
