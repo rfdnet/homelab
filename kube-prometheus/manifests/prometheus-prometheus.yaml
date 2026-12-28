@@ -51,7 +51,7 @@ spec:
       cpu: "1"
       memory: 2.5Gi
     requests:
-      cpu: "0.3"
+      cpu: "0.7"
       memory: 1Gi
 
   ruleNamespaceSelector: {}
