@@ -10,4 +10,4 @@ spec:
     - targets:
       - '192.168.0.112:9100'
   jobName: 'proxmox-host'
-  scrapeInterval: 30s
+  scrapeInterval: 60s
