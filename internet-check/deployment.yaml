@@ -6,6 +6,7 @@ metadata:
   labels:
     app.kubernetes.io/name: speedtest-tracker
 spec:
+  revisionHistoryLimit: 1
   replicas: 1
   strategy:
     type: Recreate
