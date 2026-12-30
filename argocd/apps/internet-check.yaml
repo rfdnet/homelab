@@ -11,7 +11,7 @@ spec:
     path: internet-check
   destination:
     server: https://kubernetes.default.svc
-    namespace: main
+    namespace: internet-check-home
   syncPolicy:
     automated:
       prune: false
