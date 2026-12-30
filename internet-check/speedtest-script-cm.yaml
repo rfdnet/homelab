@@ -15,6 +15,9 @@ data:
     TARGET_FILE="$OUTPUT_DIR/speedtest.prom"
     PING_HOST="${PING_HOST:-1.1.1.1}"
     TEST_URL="${TEST_URL:-}"
+    # Added upload probe env vars (empty skips upload test)
+    UPLOAD_URL="${UPLOAD_URL:-}"
+    UPLOAD_BYTES="${UPLOAD_BYTES:-5000000}"
 
     mkdir -p "$OUTPUT_DIR"
 
@@ -26,12 +29,20 @@ data:
     esac
 
     DOWN_BPS="0"
-    # Placeholder until a dedicated upload target (e.g., iperf3 VPS) is set
     UP_BPS="0"
     if [ -n "$TEST_URL" ]; then
       BYTES_PER_SEC=$(curl -fsS -m 20 -o /dev/null -w '%{speed_download}' "$TEST_URL" 2>/dev/null || echo "0")
       # Convert curl bytes/s to bits/s to match Grafana dashboard contract
       DOWN_BPS=$(awk -v s="${BYTES_PER_SEC:-0}" 'BEGIN{printf "%.0f", (s + 0) * 8}')
+    fi
+
+    # Measure upload throughput via POST speed_upload when configured
+    if [ -n "$UPLOAD_URL" ]; then
+      UP_BYTES_PER_SEC=$(dd if=/dev/zero bs=65536 count=1 2>/dev/null | tr '\0' '0' | awk -v n="$UPLOAD_BYTES" '{while(length($0)<n)$0=$0$0; print substr($0,1,n)}' | curl -fsS -m 20 -X POST --data-binary @- -o /dev/null -w '%{speed_upload}' "$UPLOAD_URL" 2>/dev/null || echo "0")
+      case "${UP_BYTES_PER_SEC:-}" in
+        ''|*[!0-9.]*) UP_BYTES_PER_SEC="0" ;;
+      esac
+      UP_BPS=$(awk -v s="${UP_BYTES_PER_SEC:-0}" 'BEGIN{printf "%.0f", (s + 0) * 8}')
     fi
 
     cat <<EOF > "$TMP_FILE"
@@ -50,4 +61,5 @@ data:
     chmod 0644 "$TMP_FILE"
     # Atomic swap prevents Prometheus from scraping a partial file
     mv -f "$TMP_FILE" "$TARGET_FILE"
-    echo "Updated $TARGET_FILE (ping=${PING_MS}ms down=${DOWN_BPS}bps)"
+    # Include upload bps in job output for quick checks
+    echo "Updated $TARGET_FILE (ping=${PING_MS}ms down=${DOWN_BPS}bps up=${UP_BPS}bps)"
