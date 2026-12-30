@@ -6,32 +6,50 @@ metadata:
 spec:
   schedule: "0 * * * *"
   concurrencyPolicy: Forbid
+  # Keep suspended until manual Job validation passes
   suspend: true
   jobTemplate:
     spec:
       template:
         spec:
           containers:
-          - name: speedtest
-            image: python:3.11-slim
-            command: ["/bin/sh", "-c"]
-            args:
-              - |
-                apt-get update && apt-get install -y curl gnupg lsb-release > /dev/null 2>&1
-                curl -s https://packagecloud.io/install/repositories/ookla/speedtest-cli/script.deb.sh | bash > /dev/null 2>&1
-                apt-get install -y speedtest > /dev/null 2>&1
-                sh /scripts/speedtest-to-prom.sh
-            volumeMounts:
-            - name: shared-metrics
-              mountPath: /metrics
-            - name: script-volume
-              mountPath: /scripts
+            - name: speedtest
+              # Switch from python:3.11-slim to reduce pull size and startup time
+              image: alpine:3.20
+              command: ["/bin/sh", "-c"]
+              args:
+                - |
+                  set -eu
+                  # Drop Ookla apt repo install to avoid rate limits and heavy I/O
+                  apk add --no-cache iputils curl >/dev/null
+                  sh /scripts/speedtest-to-prom.sh
+              env:
+                # Configurable ICMP target without editing the script
+                - name: PING_HOST
+                  value: "1.1.1.1"
+                # Optional HTTP endpoint for download speed probing
+                - name: TEST_URL
+                  value: ""
+              # Add explicit bounds to prevent CPU/memory contention on mosca-2
+              resources:
+                requests:
+                  cpu: "50m"
+                  memory: "64Mi"
+                limits:
+                  cpu: "300m"
+                  memory: "256Mi"
+              volumeMounts:
+                - name: shared-metrics
+                  mountPath: /metrics
+                - name: script-volume
+                  mountPath: /scripts
           restartPolicy: OnFailure
           volumes:
-          - name: shared-metrics
-            persistentVolumeClaim:
-              claimName: speedtest-metrics-pvc
-          - name: script-volume
-            configMap:
-              name: speedtest-script-cm
-              defaultMode: 0777
+            - name: shared-metrics
+              persistentVolumeClaim:
+                claimName: speedtest-metrics-pvc
+            - name: script-volume
+              configMap:
+                name: speedtest-script-cm
+                # Tighten from 0777 to least-privilege executable mode
+                defaultMode: 0755
