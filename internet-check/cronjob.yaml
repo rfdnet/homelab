@@ -6,8 +6,7 @@ metadata:
 spec:
   schedule: "0 * * * *"
   concurrencyPolicy: Forbid
-  # Keep suspended until manual Job validation passes
-  suspend: true
+  suspend: false
   jobTemplate:
     spec:
       backoffLimit: 2
