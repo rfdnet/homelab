@@ -2,37 +2,52 @@ apiVersion: v1
 kind: ConfigMap
 metadata:
   name: speedtest-script-cm
-  namespace: internet-check-home # Ajuste para o namespace que você está usando
+  namespace: internet-check-home
 data:
   speedtest-to-prom.sh: |
-    #!/bin/bash
+    #!/bin/sh
+    # Fail fast on errors or unset variables
+    set -eu
+
     OUTPUT_DIR="/metrics"
+    # Stage temp file on the same NFS mount so mv is atomic
+    TMP_FILE="$OUTPUT_DIR/.speedtest.prom.tmp"
+    TARGET_FILE="$OUTPUT_DIR/speedtest.prom"
+    PING_HOST="${PING_HOST:-1.1.1.1}"
+    TEST_URL="${TEST_URL:-}"
+
     mkdir -p "$OUTPUT_DIR"
-    METRIC_FILE="$OUTPUT_DIR/speedtest.prom"
 
-    # Executa o speedtest oficial em formato JSON
-    RESULT=$(speedtest --accept-license --accept-gdpr -f json 2>/dev/null)
+    # Measure avg RTT via ICMP instead of Ookla CLI to avoid rate limits
+    PING_MS=$(ping -c 5 -q "$PING_HOST" 2>/dev/null | awk -F'/' '/rtt|round-trip/{print $5}')
+    case "${PING_MS:-}" in
+      # Fallback to 0 if ping fails or returns non-numeric output
+      ''|*[!0-9.]*) PING_MS="0" ;;
+    esac
 
-    if [ $? -eq 0 ]; then
-        DOWNLOAD=$(echo "$RESULT" | grep -o '"download":{[^}]*' | grep -o '"bandwidth":[0-9]*' | awk -F: '{print $2}')
-        UPLOAD=$(echo "$RESULT" | grep -o '"upload":{[^}]*' | grep -o '"bandwidth":[0-9]*' | awk -F: '{print $2}')
-        PING=$(echo "$RESULT" | grep -o '"latency":[0-9.]*' | head -n 1 | awk -F: '{print $2}')
+    DOWN_BPS="0"
+    # Placeholder until a dedicated upload target (e.g., iperf3 VPS) is set
+    UP_BPS="0"
+    if [ -n "$TEST_URL" ]; then
+      BYTES_PER_SEC=$(curl -fsS -m 20 -o /dev/null -w '%{speed_download}' "$TEST_URL" 2>/dev/null || echo "0")
+      # Convert curl bytes/s to bits/s to match Grafana dashboard contract
+      DOWN_BPS=$(awk -v s="${BYTES_PER_SEC:-0}" 'BEGIN{printf "%.0f", (s + 0) * 8}')
+    fi
 
-        DOWN_BPS=$(( DOWNLOAD * 8 ))
-        UP_BPS=$(( UPLOAD * 8 ))
-
-        cat << EOF > "$METRIC_FILE"
+    cat <<EOF > "$TMP_FILE"
     # HELP internet_download_bps Velocidade de download da internet em bits por segundo
     # TYPE internet_download_bps gauge
-    internet_download_bps $DOWN_BPS
+    internet_download_bps ${DOWN_BPS}
     # HELP internet_upload_bps Velocidade de upload da internet em bits por segundo
     # TYPE internet_upload_bps gauge
-    internet_upload_bps $UP_BPS
-    # HELP internet_ping_ms Latência da conexão em milissegundos
+    internet_upload_bps ${UP_BPS}
+    # HELP internet_ping_ms Latencia da conexao em milissegundos
     # TYPE internet_ping_ms gauge
-    internet_ping_ms $PING
+    internet_ping_ms ${PING_MS}
     EOF
-        echo "Métricas atualizadas com sucesso em $METRIC_FILE"
-    else
-        echo "Erro ao executar o speedtest da Ookla."
-    fi
+
+    # Ensure nginx can read the file before swapping it into place
+    chmod 0644 "$TMP_FILE"
+    # Atomic swap prevents Prometheus from scraping a partial file
+    mv -f "$TMP_FILE" "$TARGET_FILE"
+    echo "Updated $TARGET_FILE (ping=${PING_MS}ms down=${DOWN_BPS}bps)"
