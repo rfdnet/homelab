@@ -4,8 +4,11 @@ metadata:
   name: speedtest-runner
   namespace: internet-check-home
 spec:
+  # Run hourly at minute 0
   schedule: "0 * * * *"
+  # Prevent overlapping runs
   concurrencyPolicy: Forbid
+  # Keep active for GitOps scheduling
   suspend: false
   jobTemplate:
     spec:
@@ -14,23 +17,23 @@ spec:
         spec:
           containers:
             - name: speedtest
-              # Switch from python:3.11-slim to reduce pull size and startup time
+              # Lightweight image for fast pulls
               image: alpine:3.20
               command: ["/bin/sh", "-c"]
               args:
                 - |
                   set -eu
-                  # Drop Ookla apt repo install to avoid rate limits and heavy I/O
+                  # Install only ICMP and HTTP tools
                   apk add --no-cache iputils curl >/dev/null
                   sh /scripts/speedtest-to-prom.sh
               env:
-                # Configurable ICMP target without editing the script
+                # ICMP RTT target
                 - name: PING_HOST
                   value: "1.1.1.1"
-                # Optional HTTP endpoint for download speed probing
+                # HTTP download probe target (10 MB)
                 - name: TEST_URL
-                  value: ""
-              # Add explicit bounds to prevent CPU/memory contention on mosca-2
+                  value: "https://speed.cloudflare.com/__down?bytes=10000000"
+              # Guardrails for worker node capacity
               resources:
                 requests:
                   cpu: "50m"
@@ -39,8 +42,10 @@ spec:
                   cpu: "300m"
                   memory: "256Mi"
               volumeMounts:
+                # Shared Prometheus textfile mount
                 - name: shared-metrics
                   mountPath: /metrics
+                # Mounted runner script
                 - name: script-volume
                   mountPath: /scripts
           restartPolicy: OnFailure
@@ -51,5 +56,5 @@ spec:
             - name: script-volume
               configMap:
                 name: speedtest-script-cm
-                # Tighten from 0777 to least-privilege executable mode
+                # Least-privilege executable mode
                 defaultMode: 0755
